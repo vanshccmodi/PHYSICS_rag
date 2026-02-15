@@ -1,0 +1,16 @@
+mlflow
+qdrant-client
+langchain
+langchain-community
+langchain-huggingface
+langchain-experimental
+sentence-transformers
+transformers
+torch
+PyMuPDF
+pyyaml
+python-dotenv
+groq
+streamlit
+numpy
+pandas

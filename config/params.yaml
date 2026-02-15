@@ -1,0 +1,35 @@
+base:
+  project: BookBrain-AI
+  random_seed: 42
+  log_level: INFO
+
+ingestion:
+  source_data: "Physics-11 1-92-126.pdf"
+  raw_data_dir: "data/raw"
+  processed_dir: "data/processed"
+  images_dir: "data/processed/images"
+  structure_file: "data/processed/structure.json"
+
+processing:
+  chunk_size: 1000
+  chunk_overlap: 200
+  min_chunk_size: 100
+  breakpoint_threshold_amount: 95
+  breakpoint_threshold_type: "percentile"
+
+embedding:
+  model_name: "nomic-ai/nomic-embed-text-v1.5"
+  device: "cuda" # or cpu
+
+vector_store:
+  collection_name: "physics_textbook"
+  path: "qdrant_data"
+  distance_metric: "COSINE"
+  vector_size: 768
+
+evaluation:
+  test_queries:
+    - "What is the center of mass?"
+    - "Define torque and its relation to angular momentum."
+    - "Explain the parallel axis theorem."
+  top_k: 5
