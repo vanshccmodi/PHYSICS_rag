@@ -1,0 +1,50 @@
+2026-02-15 15:58:24,013 - PHYSICS - INFO - Initializing MLflow Pipeline...
+2026-02-15 15:58:24,364 - PHYSICS - INFO - Started Parent Run ID: 12b8e32d019749ada08befa9ddeb3af0
+2026-02-15 15:58:24,459 - PHYSICS - INFO - Stage 1: Extraction Started
+2026-02-15 15:58:24,459 - PHYSICS - INFO - Starting Extraction Phase...
+2026-02-15 15:58:42,279 - PHYSICS - INFO - Classified 819 items from 35 pages.
+2026-02-15 15:58:42,284 - PHYSICS - INFO - Stage 1: Extraction Completed
+2026-02-15 15:58:42,321 - PHYSICS - INFO - Stage 2: Transformation Started
+2026-02-15 15:58:42,321 - PHYSICS - INFO - Building content hierarchy...
+2026-02-15 15:58:42,321 - PHYSICS - INFO - Built 18 sections.
+2026-02-15 15:58:42,323 - PHYSICS - INFO - Structure saved to data/processed/structure.json
+2026-02-15 15:58:42,333 - PHYSICS - INFO - Stage 2: Transformation Completed
+2026-02-15 15:58:42,368 - PHYSICS - INFO - Stage 3: Indexing Started
+2026-02-15 15:58:42,368 - PHYSICS - INFO - Starting Ingestion Phase...
+2026-02-15 15:59:05,518 - PHYSICS - ERROR - Pipeline Failed: This modeling file requires the following packages that were not found in your environment: einops. Run `pip install einops`
+Traceback (most recent call last):
+  File "C:\Users\modiv\Downloads\pro\try8\BookBrain-AI-main\BookBrain-AI-main\PHYSICS\main_pipeline.py", line 46, in main
+    num_chunks = index_data(config)
+                 ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\modiv\Downloads\pro\try8\BookBrain-AI-main\BookBrain-AI-main\PHYSICS\src\index.py", line 72, in index_data
+    embeddings = HuggingFaceEmbeddings(
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\modiv\Downloads\pro\try8\BookBrain-AI-main\BookBrain-AI-main\PHYSICS\.venv\Lib\site-packages\langchain_huggingface\embeddings\huggingface.py", line 97, in __init__
+    self._client = model_cls(
+                   ^^^^^^^^^^
+  File "C:\Users\modiv\Downloads\pro\try8\BookBrain-AI-main\BookBrain-AI-main\PHYSICS\.venv\Lib\site-packages\sentence_transformers\SentenceTransformer.py", line 327, in __init__
+    modules, self.module_kwargs = self._load_sbert_model(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\modiv\Downloads\pro\try8\BookBrain-AI-main\BookBrain-AI-main\PHYSICS\.venv\Lib\site-packages\sentence_transformers\SentenceTransformer.py", line 2305, in _load_sbert_model
+    module = module_class.load(
+             ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\modiv\Downloads\pro\try8\BookBrain-AI-main\BookBrain-AI-main\PHYSICS\.venv\Lib\site-packages\sentence_transformers\models\Transformer.py", line 366, in load
+    return cls(model_name_or_path=model_name_or_path, **init_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\modiv\Downloads\pro\try8\BookBrain-AI-main\BookBrain-AI-main\PHYSICS\.venv\Lib\site-packages\sentence_transformers\models\Transformer.py", line 89, in __init__
+    self._load_model(model_name_or_path, config, cache_dir, backend, is_peft_model, **model_args)
+  File "C:\Users\modiv\Downloads\pro\try8\BookBrain-AI-main\BookBrain-AI-main\PHYSICS\.venv\Lib\site-packages\sentence_transformers\models\Transformer.py", line 197, in _load_model
+    self.auto_model = AutoModel.from_pretrained(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\modiv\Downloads\pro\try8\BookBrain-AI-main\BookBrain-AI-main\PHYSICS\.venv\Lib\site-packages\transformers\models\auto\auto_factory.py", line 586, in from_pretrained
+    model_class = get_class_from_dynamic_module(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\modiv\Downloads\pro\try8\BookBrain-AI-main\BookBrain-AI-main\PHYSICS\.venv\Lib\site-packages\transformers\dynamic_module_utils.py", line 604, in get_class_from_dynamic_module
+    final_module = get_cached_module_file(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\modiv\Downloads\pro\try8\BookBrain-AI-main\BookBrain-AI-main\PHYSICS\.venv\Lib\site-packages\transformers\dynamic_module_utils.py", line 427, in get_cached_module_file
+    modules_needed = check_imports(resolved_module_file)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\modiv\Downloads\pro\try8\BookBrain-AI-main\BookBrain-AI-main\PHYSICS\.venv\Lib\site-packages\transformers\dynamic_module_utils.py", line 260, in check_imports
+    raise ImportError(
+ImportError: This modeling file requires the following packages that were not found in your environment: einops. Run `pip install einops`

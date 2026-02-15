@@ -133,7 +133,11 @@ def extract_and_classify(config: Dict[str, Any]):
     logger.info(f"Classified {len(all_items)} items from {len(doc)} pages.")
     
     # MLflow Artefacts
-    # mlflow.log_artifact(image_output_dir, artifact_path="images") # Might be too heavy for every run, careful.
+    if os.path.exists(pdf_path):
+        mlflow.log_artifact(pdf_path, artifact_path="source_data")
+        
+    if os.path.exists(image_output_dir):
+        mlflow.log_artifacts(image_output_dir, artifact_path="extracted_images")
     
     return all_items
 

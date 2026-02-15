@@ -18,18 +18,25 @@ processing:
   breakpoint_threshold_type: "percentile"
 
 embedding:
-  model_name: "nomic-ai/nomic-embed-text-v1.5"
-  device: "cuda" # or cpu
+  model_name: "thenlper/gte-small"
+  device: "cpu" # or cpu
 
 vector_store:
-  collection_name: "physics_textbook"
-  path: "qdrant_data"
+  collection_name: "physics_textbook_gte_small"
+  path: "qdrant_data_gte_small"
   distance_metric: "COSINE"
-  vector_size: 768
+  vector_size: 384
 
 evaluation:
   test_queries:
-    - "What is the center of mass?"
-    - "Define torque and its relation to angular momentum."
-    - "Explain the parallel axis theorem."
+    - "What is torque?"
+    - "Formula for rotational kinetic energy?"
+    - "Why does the center of mass matter in collisions?"
+    - "Value of gravitational constant G?"
+    - "Define the vector product of two vectors."
+    - "State the theorem of parallel axes."
+    - "What is the condition for equilibrium of a rigid body?"
+    - "Derive the relation between torque and angular momentum."
+    - "What is the center of gravity?"
+    - "Distinguish between center of mass and center of gravity."
   top_k: 5

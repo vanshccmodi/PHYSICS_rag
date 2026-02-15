@@ -14,3 +14,5 @@ groq
 streamlit
 numpy
 pandas
+dagshub
+einops

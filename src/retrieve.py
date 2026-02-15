@@ -27,9 +27,10 @@ class PhysicsRetriever:
     def get_collection_stats(self) -> Dict[str, Any]:
         try:
             info = self.client.get_collection(self.collection_name)
-            return {'vectors_count': info.vectors_count, 'status': info.status}
-        except:
-            return {'vectors_count': 0, 'status': 'unknown'}
+            return {'vectors_count': info.points_count, 'status': info.status}
+        except Exception as e:
+            logger.error(f"Error fetching stats: {e}")
+            return {'vectors_count': 0, 'status': 'error'}
 
     def retrieve(self, query: str, top_k: int = 5, chapter_filter: Optional[List[str]] = None) -> List[Any]:
         query_vector = self.embeddings.embed_query(query)
@@ -45,12 +46,12 @@ class PhysicsRetriever:
                 ]
             )
             
-        results = self.client.search(
+        results = self.client.query_points(
             collection_name=self.collection_name,
-            query_vector=query_vector,
+            query=query_vector,
             query_filter=query_filter,
             limit=top_k
-        )
+        ).points
         return results
 
     def rerank(self, query: str, initial_results: List[Any], top_k: int = 3) -> List[Any]:

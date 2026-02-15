@@ -114,6 +114,13 @@ def index_data(config: Dict[str, Any]):
     mlflow.log_metric("total_chunks", len(documents))
     mlflow.log_metric("total_estimated_tokens", total_tokens)
     
+    # Log chunks for inspection
+    chunks_debug_path = os.path.join(config["ingestion"]["processed_dir"], "chunks_debug.json")
+    with open(chunks_debug_path, "w", encoding="utf-8") as f:
+        # Convert documents to dict for serialization
+        json.dump([d.dict() for d in documents], f, indent=2, default=str)
+    mlflow.log_artifact(chunks_debug_path, artifact_path="debug_info")
+    
     # Qdrant Ingestion
     client = QdrantClient(path=config["vector_store"]["path"])
     collection_name = config["vector_store"]["collection_name"]

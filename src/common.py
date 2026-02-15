@@ -6,6 +6,9 @@ import uuid
 import mlflow
 from typing import Text, Dict, Any
 from pathlib import Path
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # --- Constants ---
 ROOT_DIR = Path(__file__).parent.parent
@@ -27,12 +30,16 @@ def get_logger(name: str):
         # File Handler
         log_dir = ROOT_DIR / "logs"
         log_dir.mkdir(exist_ok=True)
-        file_handler = logging.FileHandler(log_dir / "pipeline.log")
+        file_handler = logging.FileHandler(log_dir / "pipeline.log", encoding="utf-8")
         file_handler.setLevel(logging.INFO)
         file_handler.setFormatter(console_format)
 
         logger.addHandler(console_handler)
         logger.addHandler(file_handler)
+        
+        # Prevent crash on Windows console with emojis
+        if sys.platform == "win32":
+             sys.stdout.reconfigure(encoding='utf-8')
         
     return logger
 
@@ -47,7 +54,25 @@ def parse_config(path: Text = CONFIG_PATH) -> Dict[Text, Any]:
 # --- MLflow Setup ---
 def setup_mlflow():
     config = parse_config()
-    mlflow.set_tracking_uri(os.environ.get("MLFLOW_TRACKING_URI", "file:./mlruns"))
+    
+    # Check for DAGsHub configuration
+    dagshub_owner = os.getenv("DAGSHUB_OWNER")
+    dagshub_repo = os.getenv("DAGSHUB_REPO")
+    tracking_uri = os.getenv("MLFLOW_TRACKING_URI")
+
+    if dagshub_owner and dagshub_repo and not tracking_uri:
+        try:
+            import dagshub
+            dagshub.init(repo_owner=dagshub_owner, repo_name=dagshub_repo, mlflow=True)
+            logger.info(f"Initialized DAGsHub for {dagshub_owner}/{dagshub_repo}")
+        except ImportError:
+            logger.warning("DAGsHub library not found, falling back to local MLflow.")
+    
+    # If MLflow URI is explicitly set (e.g. via env or dagshub.init), use it
+    if not mlflow.get_tracking_uri() or mlflow.get_tracking_uri() == "file:./mlruns":
+         uri = os.environ.get("MLFLOW_TRACKING_URI", "file:./mlruns")
+         mlflow.set_tracking_uri(uri)
+
     mlflow.set_experiment(config["base"]["project"])
     return config
 

@@ -37,12 +37,7 @@ if "retriever" not in st.session_state:
 with st.sidebar:
     st.title("⚙️ Config")
     st.info(f"Using Project: {config['base']['project']}")
-    if st.button("Run Full Pipeline"):
-        with st.spinner("Executing MLflow Pipeline..."):
-            os.system("python main_pipeline.py") # Use external call to keep process clean
-            st.success("Pipeline Completed! Refresh page to see new data.")
-            st.rerun()
-
+    
     # Stats
     if "retriever" in st.session_state:
         stats = st.session_state.retriever.get_collection_stats()

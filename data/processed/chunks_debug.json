@@ -1,0 +1,1228 @@
+[
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.1",
+      "section_title": "6.1  INTRODUCTION",
+      "type": "section",
+      "chunk_index": 0,
+      "image_paths": [],
+      "char_count": 1224
+    },
+    "page_content": "Section 6.1: 6.1  INTRODUCTION\n\nIn the earlier chapters we primarily considered the motion of a single particle. (A particle is ideally represented as a point mass having no size.)  We applied the results of our study even to the motion of bodies of finite size, assuming that motion of such bodies can be described in terms of the motion of a particle. Any real body which we encounter in daily life has a finite size. In dealing with the motion of extended bodies (bodies of finite size) often the idealised model of a particle is inadequate. In this chapter we shall try to go beyond this inadequacy. We shall attempt to build an understanding of the motion of extended bodies. An extended body, in the first place, is a system of particles. We shall begin with the consideration of motion of the system as a whole. The centre of mass of a system of particles will be a key concept here. We shall discuss the motion of the centre of mass of a system of particles and usefulness of this concept in understanding the motion of extended bodies. A large class of problems with extended bodies can be solved by considering them to be rigid bodies. Ideally a rigid body is a body with a perfectly definite and unchanging shape.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.1",
+      "section_title": "6.1  INTRODUCTION",
+      "type": "section",
+      "chunk_index": 1,
+      "image_paths": [],
+      "char_count": 482
+    },
+    "page_content": "The distances between all pairs of particles of such a body do not change. It is evident from this definition of a rigid body that no real body is truly rigid, since real bodies deform under the influence of forces. But in many situations the deformations are negligible. In a number of situations involving bodies such as wheels, tops, steel beams, molecules and planets on the other hand, we can ignore that they warp (twist out of shape), bend or vibrate and treat them as rigid.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.1",
+      "section_title": "6.1 Introduction 6.2 Centre of mass 6.3 Motion of centre of mass 6.4 Linear momentum of a system of particles 6.5 Vector product of two vectors 6.6 Angular velocity and its relation with linear velocity 6.7 Torque  and  angular momentum 6.8 Equilibrium of a rigid body 6.9 Moment of inertia 6.10   Kinematics of rotational motion about a fixed axis 6.11   Dynamics of rotational motion about a fixed axis 6.12   Angular momentum in case of rotation about a fixed axis",
+      "type": "section",
+      "chunk_index": 0,
+      "image_paths": [],
+      "char_count": 516
+    },
+    "page_content": "Section 6.1: 6.1 Introduction 6.2 Centre of mass 6.3 Motion of centre of mass 6.4 Linear momentum of a system of particles 6.5 Vector product of two vectors 6.6 Angular velocity and its relation with linear velocity 6.7 Torque  and  angular momentum 6.8 Equilibrium of a rigid body 6.9 Moment of inertia 6.10   Kinematics of rotational motion about a fixed axis 6.11   Dynamics of rotational motion about a fixed axis 6.12   Angular momentum in case of rotation about a fixed axis\n\nSummary Points to Ponder Exercises",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.1",
+      "section_title": "6.1 Introduction 6.2 Centre of mass 6.3 Motion of centre of mass 6.4 Linear momentum of a system of particles 6.5 Vector product of two vectors 6.6 Angular velocity and its relation with linear velocity 6.7 Torque  and  angular momentum 6.8 Equilibrium of a rigid body 6.9 Moment of inertia 6.10   Kinematics of rotational motion about a fixed axis 6.11   Dynamics of rotational motion about a fixed axis 6.12   Angular momentum in case of rotation about a fixed axis",
+      "subsection_id": "6.1.1",
+      "subsection_title": "6.1.1  What kind of motion can a rigid body have?",
+      "type": "subsection",
+      "chunk_index": 0,
+      "image_paths": [
+        "data/processed/images/fig_6_1.png"
+      ],
+      "char_count": 358
+    },
+    "page_content": "Section 6.1 -> 6.1.1  What kind of motion can a rigid body have? (6.1.1)\n\nLet us try to explore this question by taking some examples of the motion of rigid bodies. Let us begin with a rectangular\n\nSYSTEMS OF PARTICLES AND ROTATIONAL MOTION 93\n\n[Figure]\n\nblock sliding down an inclined plane without any sidewise movement. The block is taken as a rigid body.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.1",
+      "section_title": "6.1 Introduction 6.2 Centre of mass 6.3 Motion of centre of mass 6.4 Linear momentum of a system of particles 6.5 Vector product of two vectors 6.6 Angular velocity and its relation with linear velocity 6.7 Torque  and  angular momentum 6.8 Equilibrium of a rigid body 6.9 Moment of inertia 6.10   Kinematics of rotational motion about a fixed axis 6.11   Dynamics of rotational motion about a fixed axis 6.12   Angular momentum in case of rotation about a fixed axis",
+      "subsection_id": "6.1.1",
+      "subsection_title": "6.1.1  What kind of motion can a rigid body have?",
+      "type": "subsection",
+      "chunk_index": 1,
+      "image_paths": [
+        "data/processed/images/fig_6_1.png",
+        "data/processed/images/fig_6_3.png"
+      ],
+      "char_count": 1611
+    },
+    "page_content": "Its motion down the plane is such that all the particles of the body are moving together, i.e. they have the same velocity at any instant of time. The rigid body here is in pure translational motion (Fig. 6.1). In pure translational motion at any instant of time, all particles of the body have the same velocity. Consider now the rolling motion of a solid metallic or wooden cylinder down the same inclined plane (Fig. 6.2). The rigid body in this problem, namely the cylinder, shifts from the top to the bottom of the inclined plane, and thus, seems to have translational motion. But as Fig. 6.2 shows, all its particles are not moving with the same velocity at any instant. The body, therefore, is not in pure translational motion. Its motion is translational plus \u2018something else.\u2019\n\n[Figure]\n\nmost common way to constrain a rigid body so that it does not have translational motion is to fix it along a straight line. The only possible motion of such a rigid body is rotation. The line or fixed axis about which the body is rotating is its axis of rotation. If you look around, you will come across many examples of rotation about an axis, a ceiling fan, a potter\u2019s wheel, a giant wheel in a fair, a merry-go-round and so on (Fig 6.3(a) and (b)). [Figure]\n\nFig 6.1 Translational (sliding) motion of a block down an inclined plane. (Any point like P1 or P2 of the block moves with the same velocity at any instant of time.)\n\nmost common way to constrain a rigid body so that it does not have translational motion is to fix it along a straight line. The only possible motion of such a rigid body is  rotation .",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.1",
+      "section_title": "6.1 Introduction 6.2 Centre of mass 6.3 Motion of centre of mass 6.4 Linear momentum of a system of particles 6.5 Vector product of two vectors 6.6 Angular velocity and its relation with linear velocity 6.7 Torque  and  angular momentum 6.8 Equilibrium of a rigid body 6.9 Moment of inertia 6.10   Kinematics of rotational motion about a fixed axis 6.11   Dynamics of rotational motion about a fixed axis 6.12   Angular momentum in case of rotation about a fixed axis",
+      "subsection_id": "6.1.1",
+      "subsection_title": "6.1.1  What kind of motion can a rigid body have?",
+      "type": "subsection",
+      "chunk_index": 2,
+      "image_paths": [
+        "data/processed/images/fig_6_2.png",
+        "data/processed/images/fig_6_3.png"
+      ],
+      "char_count": 549
+    },
+    "page_content": "The line or fixed axis about which the body is rotating is its  axis of rotation . If you look around, you will come across many examples of rotation about an axis, a ceiling fan, a potter\u2019s wheel, a giant wheel in a fair, a merry-go-round and so on (Fig 6.3(a) and (b)). Fig 6.1  Translational (sliding) motion of a block down an inclined plane. (Any point like P 1  or P 2  of the block moves with the same velocity at any instant of time.)\n\n[Figure]\n\n(b) Fig. 6.3 Rotation about a fixed axis (a) A ceiling fan (b) A potter\u2019s wheel. [Figure]\n\nFig.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.1",
+      "section_title": "6.1 Introduction 6.2 Centre of mass 6.3 Motion of centre of mass 6.4 Linear momentum of a system of particles 6.5 Vector product of two vectors 6.6 Angular velocity and its relation with linear velocity 6.7 Torque  and  angular momentum 6.8 Equilibrium of a rigid body 6.9 Moment of inertia 6.10   Kinematics of rotational motion about a fixed axis 6.11   Dynamics of rotational motion about a fixed axis 6.12   Angular momentum in case of rotation about a fixed axis",
+      "subsection_id": "6.1.1",
+      "subsection_title": "6.1.1  What kind of motion can a rigid body have?",
+      "type": "subsection",
+      "chunk_index": 3,
+      "image_paths": [],
+      "char_count": 281
+    },
+    "page_content": "6.2 Rolling motion of a cylinder. It is not pure translational motion. Points P1, P2, P3 and P4 have different velocities (shown by arrows) at any instant of time. In fact, the velocity of the point of contact P3 is zero at any instant, if the cylinder rolls without slipping. Fig.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.1",
+      "section_title": "6.1 Introduction 6.2 Centre of mass 6.3 Motion of centre of mass 6.4 Linear momentum of a system of particles 6.5 Vector product of two vectors 6.6 Angular velocity and its relation with linear velocity 6.7 Torque  and  angular momentum 6.8 Equilibrium of a rigid body 6.9 Moment of inertia 6.10   Kinematics of rotational motion about a fixed axis 6.11   Dynamics of rotational motion about a fixed axis 6.12   Angular momentum in case of rotation about a fixed axis",
+      "subsection_id": "6.1.1",
+      "subsection_title": "6.1.1  What kind of motion can a rigid body have?",
+      "type": "subsection",
+      "chunk_index": 4,
+      "image_paths": [],
+      "char_count": 298
+    },
+    "page_content": "6.2   Rolling motion of a cylinder. It is not pure translational motion. Points P 1 , P 2 ,   P 3  and P 4 have different velocities (shown by arrows) at any instant of time. In fact, the velocity of the point of contact P 3  is zero at any instant, if the cylinder rolls without slipping. (b) Fig.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.1",
+      "section_title": "6.1 Introduction 6.2 Centre of mass 6.3 Motion of centre of mass 6.4 Linear momentum of a system of particles 6.5 Vector product of two vectors 6.6 Angular velocity and its relation with linear velocity 6.7 Torque  and  angular momentum 6.8 Equilibrium of a rigid body 6.9 Moment of inertia 6.10   Kinematics of rotational motion about a fixed axis 6.11   Dynamics of rotational motion about a fixed axis 6.12   Angular momentum in case of rotation about a fixed axis",
+      "subsection_id": "6.1.1",
+      "subsection_title": "6.1.1  What kind of motion can a rigid body have?",
+      "type": "subsection",
+      "chunk_index": 5,
+      "image_paths": [
+        "data/processed/images/fig_6_5.png",
+        "data/processed/images/fig_6_4.png"
+      ],
+      "char_count": 2052
+    },
+    "page_content": "6.3   Rotation about a fixed axis (a) A ceiling fan (b) A potter\u2019s wheel . In order to understand what this \u2018something else\u2019 is, let us take a rigid body so constrained that it cannot have translational motion. The\n\nLet us try to understand what rotation is, what characterises rotation. You may notice that in rotation of a rigid body about a fixed axis,\n\n(a)\n\n[Figure]\n\nevery particle of the body moves in a circle, which lies in a plane perpendicular to the axis and has its centre on the axis. Fig. 6.4 shows the rotational motion of a rigid body about a fixed axis (the z-axis of the frame of reference). Let P1 be a particle of the rigid body, arbitrarily chosen and at a distance r1 from fixed axis. The particle P1 describes a circle of radius  r1 with its centre C1 on the fixed axis. The circle lies in a plane perpendicular to the axis. The figure also shows another particle P2 of the rigid body, P2 is at a distance r2 from the fixed axis. The particle P2 moves in a circle of radius r2 and with centre C2 on the axis. This circle, too, lies in a plane perpendicular to the axis. Note that the circles described by P1 and P2 may lie in different planes; both these planes, however, are perpendicular to the fixed axis. For any particle on the axis like P3, r = 0. Any such particle remains stationary while the body rotates. This is expected since the axis of rotation is fixed. [Figure]\n\nFig. 6.5 (a) A spinning top (The point of contact of the top with the ground, its tip O, is fixed.)\n\n[Figure]\n\nFig. 6.5 (b) An oscillating table fan with rotating blades. The pivot of the fan, point O, is fixed. The blades of the fan are under rotational motion, whereas, the axis of rotation of  the fan blades is oscillating. [Figure]\n\nFig. 6.4 A rigid body rotation about the z-axis (Each point of the body such as P1 or P2 describes a circle with its centre (C1 or C2) on the axis of rotation. The radius of the circle (r1or r2) is the perpendicular distance of the point (P1 or P2) from the axis. A point on the axis like P3 remains stationary).",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.1",
+      "section_title": "6.1 Introduction 6.2 Centre of mass 6.3 Motion of centre of mass 6.4 Linear momentum of a system of particles 6.5 Vector product of two vectors 6.6 Angular velocity and its relation with linear velocity 6.7 Torque  and  angular momentum 6.8 Equilibrium of a rigid body 6.9 Moment of inertia 6.10   Kinematics of rotational motion about a fixed axis 6.11   Dynamics of rotational motion about a fixed axis 6.12   Angular momentum in case of rotation about a fixed axis",
+      "subsection_id": "6.1.1",
+      "subsection_title": "6.1.1  What kind of motion can a rigid body have?",
+      "type": "subsection",
+      "chunk_index": 6,
+      "image_paths": [
+        "data/processed/images/fig_6_5.png"
+      ],
+      "char_count": 4152
+    },
+    "page_content": "[Figure]\n\nIn some examples of rotation, however, the axis may not be fixed. A prominent example of this kind of rotation is a top spinning in place [Fig. 6.5(a)]. (We assume that the top does not slip from place to place and so does not have translational motion.)  We know from experience that the axis of such a spinning top moves around the vertical through its point of contact with the ground, sweeping out a cone as shown in Fig. 6.5(a). (This movement of the axis of the top around the vertical is termed precession.) Note, the point of contact of the top with ground is fixed. The axis of rotation of the top at any instant passes through the point of contact. Another simple example of this kind of rotation is the oscillating table fan or a pedestal fan [Fig.6.5(b)]. You may have observed that the\n\nFig. 6.5 (a)   A spinning top (The point of contact of the top with the ground, its tip O, is fixed.)\n\nAxis of rotation from blades\n\nFig. 6.4 A rigid body rotation about the z-axis  ( Each point of the body such as P 1  or P 2  describes a circle with its centre (C 1 or C 2 )  on the axis of rotation. The radius of the circle  ( r 1 or r 2 )  is the perpendicular distance of the point  ( P 1  or P 2 )  from the axis. A point on the axis like P 3  remains stationary). every particle of the body moves in a circle, which lies in a plane perpendicular to the axis and has its centre on the axis . Fig. 6.4 shows the rotational motion of a rigid body about a fixed axis (the  z -axis of the frame of reference). Let P 1 be a particle of the rigid body, arbitrarily chosen and at a distance  r 1  from fixed axis. The particle P 1  describes a circle of radius   r 1  with its centre C 1  on the fixed axis. The circle lies in a plane perpendicular to the axis. The figure also shows another particle P 2  of the rigid body, P 2  is at a distance  r 2  from the fixed axis. The particle P 2 moves in a circle of radius  r 2  and with centre C 2 on the axis. This circle, too, lies in a plane perpendicular to the axis. Note that the circles described by P 1  and P 2  may lie in different planes; both these planes, however, are perpendicular to the fixed axis. For any particle on the axis like P 3 ,  r  = 0. Any such particle remains stationary while the body rotates. This is expected since the axis of rotation is fixed. In some examples of rotation, however, the axis may not be fixed. A prominent example of this kind of rotation is a top spinning in place [Fig. 6.5(a)]. (We assume that the top does not slip from place to place and so does not have translational motion.)  We know from experience that the axis of such a spinning top moves around the vertical through its point of contact with the ground, sweeping out a cone as shown in Fig. 6.5(a). (This movement of the axis of the top around the vertical is termed  precession . ) Note, the  point of contact of the top with ground is fixed . The axis of rotation of the top at any instant passes through the point of contact. Another simple example of this kind of rotation is the oscillating table fan or a pedestal fan [Fig.6.5(b)]. You may have observed that the\n\nAxis of oscillation\n\nSYSTEMS OF PARTICLES AND ROTATIONAL MOTION 95\n\naxis of rotation of such a fan has an oscillating (sidewise) movement in a horizontal plane about the vertical through the point at which the axis is pivoted (point O in Fig. 6.5(b)). While the fan rotates and its axis moves sidewise, this point is fixed. Thus, in more general cases of rotation, such as the rotation of a top or a pedestal fan,  one point and not one line,  of the rigid body is fixed. In this case the axis is not fixed, though it always passes through the fixed point. In our study, however, we mostly deal with the simpler and special case of rotation in which one line (i.e. the axis) is fixed. Thus, for us rotation will be about a fixed axis only unless stated otherwise. The rolling motion of a cylinder down an inclined plane is a combination of rotation about a fixed axis and translation. Thus, the \u2018something else\u2019 in the case of rolling motion which we referred to earlier is rotational motion. You will find Fig.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.1",
+      "section_title": "6.1 Introduction 6.2 Centre of mass 6.3 Motion of centre of mass 6.4 Linear momentum of a system of particles 6.5 Vector product of two vectors 6.6 Angular velocity and its relation with linear velocity 6.7 Torque  and  angular momentum 6.8 Equilibrium of a rigid body 6.9 Moment of inertia 6.10   Kinematics of rotational motion about a fixed axis 6.11   Dynamics of rotational motion about a fixed axis 6.12   Angular momentum in case of rotation about a fixed axis",
+      "subsection_id": "6.1.1",
+      "subsection_title": "6.1.1  What kind of motion can a rigid body have?",
+      "type": "subsection",
+      "chunk_index": 7,
+      "image_paths": [
+        "data/processed/images/fig_6_6.png"
+      ],
+      "char_count": 1979
+    },
+    "page_content": "6.6(a) and (b) instructive from this point of view. Both these figures show motion of the same body along identical translational trajectory. In one case, Fig. 6.6(a), the motion is a pure translation; in the other case [Fig. 6.6(b)] it is a combination of translation and rotation. (You may try to reproduce the two types of motion shown, using a rigid object like a heavy book.) We now recapitulate the most important observations of the present section:  The motion of a rigid body which is not pivoted or fixed in some way is either a pure translation or a combination of translation and rotation. The motion of a rigid body which is pivoted or fixed in some way is rotation. The rotation may be about an axis that is fixed (e.g. a ceiling fan) or moving (e.g. an oscillating table fan [Fig.6.5(b)]). We shall, in the present chapter, consider rotational motion about a fixed axis only. [Figure]\n\nFig. 6.6(a) Motion of a rigid body which is pure translation. [Figure]\n\nFig. 6.6(b) Motion of a rigid body which is a combination of translation and rotation. [Figure]\n\nFig 6.6 (a) and 6.6 (b) illustrate different motions of the same body. Note P is an arbitrary point of the body; O is the centre of mass of the body, which is defined in the next section. Suffice to say here that the trajectories of O are the translational trajectories Tr1 and Tr2 of the body. The positions O and P at three different instants of time are shown by O1, O2, and O3, and P1, P2 and P3, respectively, in both Figs. 6.6 (a) and (b) . As seen from Fig. 6.6(a), at any instant the velocities of any particles like O and P of the body are the same in pure translation. Notice, in this case the orientation of OP, i.e. the angle OP makes with a fixed direction, say the horizontal, remains the same, i.e. \u03b11 = \u03b12 = \u03b13. Fig. 6.6 (b) illustrates a case of combination of translation and rotation. In this case, at any instants the velocities of O and P differ. Also, \u03b11, \u03b12 and \u03b13 may all be different.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.2",
+      "section_title": "6.2   CENTRE OF MASS",
+      "type": "section",
+      "chunk_index": 0,
+      "image_paths": [],
+      "char_count": 819
+    },
+    "page_content": "Section 6.2: 6.2   CENTRE OF MASS\n\nWe shall first see what the centre of mass of a system of particles is and then discuss its significance. For simplicity we shall start with a two particle system. We shall take the line joining the two particles to be the  x - axis. Fig. 6.6(b)  Motion of a rigid body which is a combination of translation and rotation. Fig 6.6 (a) and 6.6 (b) illustrate different motions of the same body. Note P is an arbitrary point of the body; O is the centre of mass of the body, which is defined in the next section. Suffice to say here that the trajectories of O are the translational trajectories Tr 1  and Tr 2  of the body. The positions O and P at three different instants of time are shown by O 1 , O 2 , and O 3 , and P 1 , P 2  and P 3 , respectively, in both Figs. 6.6 (a) and (b) .",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.2",
+      "section_title": "6.2   CENTRE OF MASS",
+      "type": "section",
+      "chunk_index": 1,
+      "image_paths": [],
+      "char_count": 288
+    },
+    "page_content": "As seen from Fig. 6.6(a), at any instant the velocities of any particles like O and P of the body are the same in pure translation. Notice, in this case the orientation of OP, i.e. the angle OP makes with a fixed direction, say the horizontal, remains the same, i.e. \u03b1 1  =  \u03b1 2  =  \u03b1 3 .",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.2",
+      "section_title": "6.2   CENTRE OF MASS",
+      "type": "section",
+      "chunk_index": 2,
+      "image_paths": [
+        "data/processed/images/fig_6_7.png"
+      ],
+      "char_count": 4310
+    },
+    "page_content": "Fig. 6.6 (b) illustrates a case of combination of translation and rotation. In this case, at any instants the velocities of O and P differ. Also, \u03b1 1 ,  \u03b1 2  and  \u03b1 3  may all be different. Let the distances of the two particles be  x 1 and  x 2  respectively from some origin O. Let  m 1 and  m 2  be respectively the masses of the two\n\n[Figure]\n\nFig. 6.7\n\nparticles. The centre of mass of the system is that   point C which is at a distance  X  from O, where  X  is given by\n\n1 2 3 1 2 3 ( ) 3 3 m   y y y y y y Y m + + + + = =\n\nThus, for three particles of equal mass, the centre of mass coincides with the centroid of the triangle formed by the particles. Results of Eqs. (6.3a) and (6.3b) are generalised easily to a system of  n  particles, not necessarily lying in a plane, but distributed in space. The centre of mass of such a system is at ( X, Y, Z  ), where\n\nm   x m   x X m m + = + (6.1)\n\n1 1 2 2\n\n1 2\n\nIn Eq. (6.1),  X  can be regarded as the mass- weighted mean of   x 1  and  x 2 . If the two particles have the same mass  m 1  =  m 2  =  m ,  then\n\n1 2 1 2 2 2 mx mx x x X m + + = =\n\ni i m   x X M =   \u2211 (6.4a)\n\nThus, for two particles of equal mass the centre of mass lies exactly midway between them. If we have  n  particles of masses  m 1 ,  m 2 , ... m n  respectively, along a straight line taken as the  x - axis, then by definition the position of the centre of the mass of the system of particles is given by. i i m   y Y M =   \u2211 (6.4b)\n\nand\n\nHere  M  =  i m \u2211 is the total mass of the\n\nn\n\n\u2211\n\nm   x\n\n\u2211 \u2211 \u2211\n\ni i i\n\nm   x\n\n+ + ... + + +... +   (6.2)\n\nX m   x m   x m   x m m m\n\nsystem. The index  i  runs from 1 to  n;   m i  is the mass of the  i th  particle and the position of the i th  particle is given by ( x i ,  y i ,  z i ). Eqs. (6.4a), (6.4b) and (6.4c) can be combined into one equation using the notation\n\ni = = = =\n\nn i i\n\n1 1 2 2\n\n1\n\nn n\n\nm\n\n1 2\n\nn\n\nm\n\ni i\n\n=\n\n1\n\nwhere   x 1 ,  x 2 ,... x n  are the distances of the particles from the origin;  X  is also measured from\n\nthe same origin. The symbol  \u2211 (the Greek letter\n\nof position vectors. Let   i r    be the position vector of the  i th  particle and  R  be the position vector of the centre of mass:\n\nsigma) denotes summation, in this case over  n particles. The sum\n\n\u0001 i i i i x y z = + + r i j k \u0275 \u0275\n\ni m M = \u2211 is the total mass of the system. Suppose that we have three particles, not lying in a straight line. We may define  x\u2013  and  y \u2013 axes in the plane in which the particles lie and represent the positions of the three particles by coordinates ( x 1 , y 1 ), ( x 2 , y 2 ) and ( x 3 , y 3 ) respectively. Let the masses of the three particles be  m 1 ,  m 2 and  m 3  respectively. The centre of mass C of the system of the three particles is defined and located by the coordinates ( X, Y)  given by\n\nand  \u0001 X Y Z = + + R i j k \u0275 \u0275\n\nM =   \u2211 r R\n\nThen\n\n(6.4d) The sum on the right hand side is a vector sum. Note the economy of expressions we achieve by use of vectors. If the origin of the frame of reference (the coordinate system) is chosen to\n\nbe the centre of mass then   0 i   i m = \u2211 r for the\n\nm   x m   x m   x X m m m + + = + + (6.3a)\n\n1 1 2 2 3 3\n\ngiven system of particles. A rigid body, such as a metre stick or a flywheel, is a system of closely packed particles; Eqs. (6.4a), (6.4b), (6.4c) and (6.4d) are therefore, applicable to a rigid body. The number of particles (atoms or molecules) in such a body is so large that it is impossible to carry out the summations over individual particles in these equations. Since the spacing of the particles is\n\n1 2 3\n\nm   y m   y m   y Y m m m + + = + + (6.3b)\n\n1 1 2 2 3 3\n\n1 2 3\n\nFor the particles of equal mass  m  =  m 1  =  m 2 =  m 3 ,\n\n1 2 3 1 2 3 ( ) 3 3 m   x x x x x x X m + + + + = =\n\ni i m   z Z M =   \u2211 (6.4c)\n\ni   i m\n\nSYSTEMS OF PARTICLES AND ROTATIONAL MOTION 97\n\nLet us consider a thin rod, whose width and breath (in case the cross section of the rod is rectangular) or radius (in case the cross section of the rod is cylindrical) is much smaller than its length. Taking the origin to be at the geometric centre of the rod and  x -axis to be along the length of the rod, we can say that on account of reflection symmetry, for every element  dm  of the rod at  x , there is an element of the same mass  dm  located at \u2013 x  (Fig. 6.8).",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.2",
+      "section_title": "6.2   CENTRE OF MASS",
+      "type": "section",
+      "chunk_index": 3,
+      "image_paths": [
+        "data/processed/images/fig_6_9.png"
+      ],
+      "char_count": 2533
+    },
+    "page_content": "small, we can treat the body as a continuous distribution of mass. We subdivide the body into n  small elements of mass;   \u2206 m 1 ,  \u2206 m 2 ... \u2206 m n ; the i th  element   \u2206 m i  is taken to be located about the point  ( x i ,  y i ,  z i ). The coordinates of the centre of mass are then approximately given by\n\n\u2206 \u2206 \u2206 = = = \u2206 \u2206 \u2206 \u2211 \u2211 \u2211 \u2211 \u2211 \u2211\n\nm   x m   y m   z X Y Z m m m\n\n( ) ( ) ( ) , , i i i i i i\n\ni i i\n\nAs we make  n  bigger and bigger and each \u2206 m i  smaller and smaller, these expressions become exact. In that case, we denote the sums over  i  by integrals. Thus,\n\nThe net contribution of every such pair to\n\nthe integral and hence the integral   itself is zero. From Eq. (6.6), the point for which the integral  itself is zero, is the centre of mass. Thus, the centre of mass of a homogenous thin rod coincides with its geometric centre. This can be understood on the basis of reflection symmetry. The same symmetry argument will apply to homogeneous rings, discs, spheres, or even thick rods of circular or rectangular cross section. For all such bodies you will realise that for every element  dm  at a point ( x, y, z ) one can always take an element of the same mass at the point (\u2013 x, \u2013y, \u2013z ). (In other words, the origin is a point of reflection symmetry for these bodies.) As a result, the integrals in Eq. (6.5 a) all are zero. This means that for all the above bodies, their centre of mass coincides with their geometric centre. \u2206 m m M i   \u2192 = \u222b \u2211 d ,\n\n( ) , \u2206 m   x x m i i   \u2192 \u222b \u2211 d\n\n( ) , \u2206 m   y y m i i   \u2192 \u222b \u2211 d\n\nand ( \u2206 m   z z m i i ) \u2192 \u222b \u2211 d\n\nHere  M  is the total mass of the body. The coordinates of the centre of mass now are\n\nX M x m   Y M y m Z M z m = = = \u222b \u222b \u222b 1 1 1 d d d , and     (6.5a)\n\nThe vector expression equivalent to these three scalar expressions is\n\nR r = \u222b 1 M m d (6.5b)\n\nIf we choose, the centre of mass as the origin of our coordinate system,\n\nExample 6.1  Find the centre of mass of three particles at the vertices of an equilateral triangle. The masses of the particles are 100g, 150g, and 200g respectively. Each side of the equilateral triangle is 0.5m long. u\n\n= R 0\n\ni.e., r 0 d m   = \u222b\n\nor  x m y m z m d d d = = = \u222b \u222b \u222b 0 (6.6)\n\nOften we have to calculate the centre of mass of homogeneous bodies of regular shapes like rings, discs, spheres, rods etc. (By a homogeneous body we mean a body with uniformly distributed mass.) By using symmetry consideration, we can easily show that the centres of mass of these bodies lie at their geometric centres. Answer\n\n[Figure]\n\nFig.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.2",
+      "section_title": "6.2   CENTRE OF MASS",
+      "type": "section",
+      "chunk_index": 4,
+      "image_paths": [
+        "data/processed/images/fig_6_10.png",
+        "data/processed/images/fig_6_11.png"
+      ],
+      "char_count": 2324
+    },
+    "page_content": "6.9 Fig. 6.8 Determining the CM of a thin rod. Fig. 6.9 Fig. 6.8  Determining the CM of a thin rod. With the  x\u2013 and  y\u2013 axes chosen as shown in Fig. 6.9, the coordinates of points O, A and B forming the equilateral triangle are respectively (0,0),\n\nconcurrence of the medians, i.e. on the centroid G of the triangle. \u22b3\n\n[Figure]\n\nAnswer  The lamina (\u2206LMN) may be subdivided into narrow strips each parallel to the base (MN) as shown in Fig. 6.10\n\n[Figure]\n\nAnswer  Choosing the X and Y axes as shown in Fig. 6.11 we have the coordinates of the vertices of the L-shaped lamina as given in the figure. We  can  think  of  the L-shape to consist of 3 squares each of length 1m. The mass of each square is 1kg, since the lamina is uniform. The centres of mass C1, C2 and C3 of the squares are, by symmetry, their geometric centres and have coordinates (1/2,1/2), (3/2,1/2), (1/2,3/2) respectively. We take the masses of the squares to be concentrated at these points. The centre of mass of the whole L shape (X, Y) is the centre of mass of these mass points. u\n\nExample 6.3  Find the centre of mass of a uniform L-shaped lamina (a thin flat plate) with dimensions as shown. The mass of the lamina is 3 kg. (0.5,0), (0.25,0.25 3   ). Let the masses 100 g, 150g and 200g be located at O, A and B be respectively. Then,\n\nm   x m   x m   x X m m m + + = + +\n\n1 1 2 2 3 3\n\nAnswer   Choosing the  X  and  Y  axes as shown in Fig. 6.11 we have the coordinates of the vertices of the L-shaped lamina as given in the figure. We  can  think  of  the L-shape to consist of 3 squares each of length 1m. The mass of each square is 1kg, since the lamina is uniform. The centres of mass C 1 , C 2 and C 3  of the squares are, by symmetry, their geometric centres and have coordinates (1/2,1/2), (3/2,1/2), (1/2,3/2) respectively. We take the masses of the squares to be concentrated at these points. The centre of mass of the whole L shape ( X ,  Y ) is the centre of mass of these mass points. 1 2 3\n\n(   ) 100   0 150(0.5) 200(0.25) g m\n\n+ +         = + +\n\n(100 150 200)   g\n\n75 50 125 5 m m m 450 450 18 + = = =\n\n450   g Y     + +     =\n\n100(0) 150(0) 200(0.25   3) g m\n\n[Figure]\n\nFig. 6.10\n\n50   3 3 1 m m m 450 9 3   3 = = =\n\nThe centre of mass C is shown in the figure. Note that it is not the geometric centre of the triangle OAB. Why?",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.2",
+      "section_title": "6.2   CENTRE OF MASS",
+      "type": "section",
+      "chunk_index": 5,
+      "image_paths": [
+        "data/processed/images/fig_6_11.png"
+      ],
+      "char_count": 748
+    },
+    "page_content": "\u22b3\n\n[Figure]\n\nFig. 6.11\n\nu\n\nExample 6.2   Find the centre of mass of a triangular lamina. Answer   The lamina ( \u2206 LMN ) may be subdivided into narrow strips each parallel to the base  (MN) as shown in Fig. 6.10\n\nHence\n\n1 1 1   kg X + + = + +   5 m 6 =\n\nBy symmetry each strip has its centre of mass at its midpoint. If we join the midpoint of all the strips we get the median LP. The centre of mass of the triangle as a whole therefore, has to lie on the median LP. Similarly, we can argue that it lies on the median MQ and NR. This means the centre of mass lies on the point of\n\n1(1/2) 1(1/2) 1(3/2) kg m 5 m 1 1 1   kg 6 Y     + +     = = + +\n\nThe centre of mass of the L-shape lies on the line OD. We could have guessed this without calculations.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.2",
+      "section_title": "6.2   CENTRE OF MASS",
+      "type": "section",
+      "chunk_index": 6,
+      "image_paths": [],
+      "char_count": 434
+    },
+    "page_content": "Can you tell why? Suppose, the three squares that make up the L shaped lamina\n\n[ ] ( )\n\n1(1/2) 1(3/2) 1(1/2)   kg m\n\n[ ] ( )\n\nSYSTEMS OF PARTICLES AND ROTATIONAL MOTION 99\n\nof Fig. 6.11 had different masses. How will you then determine the centre of mass of the lamina? \u22b3\n\nThus, the total mass of a system of particles times the acceleration of its centre of mass is the vector sum of all the forces acting on the system of particles.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.3",
+      "section_title": "6.3   MOTION OF CENTRE OF MASS",
+      "type": "section",
+      "chunk_index": 0,
+      "image_paths": [],
+      "char_count": 2752
+    },
+    "page_content": "Section 6.3: 6.3   MOTION OF CENTRE OF MASS\n\nNote when we talk of the force  1 F   on the first particle, it is not a single force, but the vector sum of all the forces on the first particle; likewise for the second particle etc. Among these forces on each particle there will be  external  forces exerted by bodies outside the system and also internal  forces exerted by the particles on one another. We know from Newton\u2019s third law that these internal forces occur in equal and opposite pairs and in the sum of forces of Eq. (6.10), their contribution is zero. Only the external forces contribute to the equation. We can then rewrite Eq. (6.10) as\n\nEquipped with the definition of the centre of mass, we are now in a position to discuss its physical importance for a system of  n  particles. We may rewrite Eq.(6.4d) as\n\n1   1 2   2 ... i i n   n M m m m m = = + + + \u2211 R r r r r (6.7)\n\nDifferentiating the two sides of the equation with respect to time we get\n\nd d d d ... d d d\n\nn n M m m m t t t dt = + + + r r r R\n\n1 2 1 2\n\nor\n\next M = A F (6.11)\n\n1 1 2 2 ... n n M m m m = + + + V v v v (6.8)\n\nwhere  ext F  represents the sum of all external forces acting on the particles of the system. Eq. (6.11) states that  the centre of mass of a system of particles moves as if all the mass of the   system was concentrated at the centre of mass and all the external forces were applied at that point. Notice, to determine the motion of the centre of mass no knowledge of internal forces of the system of particles is required; for this purpose we need to know only the external forces. To obtain Eq. (6.11) we did not need to specify the nature of the system of particles. The system may be a collection of particles in which there may be all kinds of internal motions, or it may be a rigid body which has either pure translational motion or a combination of translational and rotational motion. Whatever is the system and the motion of its individual particles, the centre of mass moves according to Eq. (6.11). Instead of treating extended bodies as single particles as we have done in earlier chapters, we can now treat them as systems of particles. We can obtain the translational component of their motion, i.e. the motion of the centre of mass of the system, by taking the mass of the whole system to be concentrated at the centre of mass and all the external forces on the system to be acting at the centre of mass. This is the procedure that we followed earlier in analysing forces on bodies and solving\n\nwhere   ( ) 1 1 d /d t = v r  is the velocity of the first\n\nparticle  ( ) 2 2 d dt = v r is the velocity of the\n\nsecond particle etc. and  d /d t = V R  is the velocity of the centre of mass. Note that we assumed the masses  m 1 ,  m 2 , ...",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.3",
+      "section_title": "6.3   MOTION OF CENTRE OF MASS",
+      "type": "section",
+      "chunk_index": 1,
+      "image_paths": [],
+      "char_count": 729
+    },
+    "page_content": "etc. do not change in time. We have therefore, treated them as constants in differentiating the equations with respect to time. Differentiating Eq.(6.8) with respect to time, we obtain\n\n1 2 1 2 d d d d ... d d d d\n\nn n M m m m t t t t = + + + v v v V\n\nor\n\n1 1 2 2 ... n n M m m m = + + + A a a a (6.9)\n\nwhere  ( ) 1 1 d /d t = a v  is the acceleration of the\n\nfirst particle,   ( ) 2 2 d /d t = a v  is the acceleration\n\nof the second particle etc. and   ( ) d /d t = A V  is the acceleration of the centre of mass of the system of particles. Now, from Newton\u2019s second law, the force\n\nacting on the first particle is given by  1 1 1 m = F a   . The force acting on the second particle is given\n\nby  2 2 2 m = F a   and so on. Eq.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.3",
+      "section_title": "6.3   MOTION OF CENTRE OF MASS",
+      "type": "section",
+      "chunk_index": 2,
+      "image_paths": [
+        "data/processed/images/fig_6_12.png"
+      ],
+      "char_count": 1853
+    },
+    "page_content": "(6.9) may be written as\n\n1 2 ... n M = + + + A F F F (6.10)\n\nproblems without explicitly outlining and justifying the procedure. We now realise that in earlier studies we assumed, without saying so, that rotational motion and/or internal motion of the particles were either absent or negligible. We no longer need to do this. We have not only found the justification of the procedure we followed earlier; but we also have found how to describe and separate the translational motion of (1) a rigid body which may be rotating as well,  or (2) a system of particles with all kinds of internal motion. where  F  is the force on the particle. Let us consider a system of  n  particles with masses  m 1 ,\n\nm 2 ,... m n  respectively and velocities  1 2 , ,....... n v v v respectively. The particles may be interacting and have external forces acting on them. The\n\nlinear momentum of the first particle is  1 1 m   v   ,\n\nof the second particle is  2 2 m   v    and so on. For the system of  n  particles, the linear momentum of the system is defined to be the vector sum of all individual particles of the system,\n\n[Figure]\n\nFig. 6.12 The centre of mass of the fragments of the projectile continues along the same parabolic path which it would have followed if there were no explosion. [Figure]\n\nFigure 6.12 is a good illustration of Eq. (6.11). A projectile, following the usual parabolic trajectory, explodes into fragments midway in air. The forces leading to the explosion are internal forces. They contribute nothing to the motion of the centre of mass. The total external force, namely, the force of gravity acting on the body, is the same before and after the explosion. The centre of mass under the influence of the external force continues, therefore, along the same parabolic trajectory as it would have followed if there were no explosion. 1 2 ...",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.3",
+      "section_title": "6.3   MOTION OF CENTRE OF MASS",
+      "type": "section",
+      "chunk_index": 3,
+      "image_paths": [],
+      "char_count": 1276
+    },
+    "page_content": "n = + + + P p p p\n\n1 1 2 2 ... n n m m m = + + + v v v ( 6.14) Comparing this with Eq. (6.8)\n\nM = P V (6.15) Thus,  the total momentum of a system of particles is equal to the product of the total mass of the system and the velocity of its centre of mass . Differentiating Eq. (6.15) with respect to time,\n\nd d d d M M t t = = P V A (6.16)\n\nComparing Eq.(6.16) and Eq. (6.11),\n\nd\n\next t   = P F (6.17)\n\nd\n\nThis is the statement of  Newton\u2019s second law of motion extended to a system of particles. Suppose now, that the sum of external forces acting on a system of particles is zero. Then from Eq.(6.17)\n\nor d 0 d t   = P P   = Constant (6.18a)\n\nThus, when the total external force acting on a system of particles is zero, the total linear momentum of the system is constant. This is the law of conservation of the total linear momentum of a system of particles. Because of Eq. (6.15), this also means that when the total external force on the system is zero the velocity of the centre of mass remains constant. (We assume throughout the discussion on systems of particles in this chapter that the total mass of the system remains constant.) Note that on account of the internal forces, i.e. the forces exerted by the particles on one another, the individual particles may have",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.4",
+      "section_title": "6.4   LINEAR MOMENTUM OF A SYSTEM OF PARTICLES",
+      "type": "section",
+      "chunk_index": 0,
+      "image_paths": [],
+      "char_count": 512
+    },
+    "page_content": "Section 6.4: 6.4   LINEAR MOMENTUM OF A SYSTEM OF PARTICLES\n\nLet us recall that the linear momentum of a particle is defined as\n\nm = p v (6.12) Let us also recall that Newton\u2019s second law written in symbolic form for a single particle is\n\nd\n\nd t = p F (6.13)\n\nSYSTEMS OF PARTICLES AND ROTATIONAL MOTION 101\n\ncomplicated trajectories. Yet, if the total external force acting on the system is zero, the centre of mass moves with  a  constant velocity, i.e., moves uniformly in a straight line like a free particle.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.4",
+      "section_title": "6.4   LINEAR MOMENTUM OF A SYSTEM OF PARTICLES",
+      "type": "section",
+      "chunk_index": 1,
+      "image_paths": [
+        "data/processed/images/fig_6_13.png",
+        "data/processed/images/fig_6_14.png"
+      ],
+      "char_count": 2528
+    },
+    "page_content": "The vector Eq. (6.18a) is equivalent to three scalar equations, P x  =  c 1 ,  P y   =  c 2   and  P z   =  c 3 (6.18 b) Here  P x ,   P y   and  P z   are the components of the total linear momentum vector  P  along the  x\u2013, y\u2013 and  z\u2013 axes respectively;  c 1 ,  c 2  and  c 3  are constants. [Figure]\n\nFig. 6.13 (a) A heavy nucleus radium (Ra) splits into a lighter nucleus radon (Rn) and an alpha particle (nucleus of helium atom). The CM of the system is in uniform motion. (b) The same spliting of the heavy nucleus radium (Ra) with the centre of mass at rest. The two product particles fly back to back. [Figure]\n\nmove back to back with their centre of mass remaining at rest as shown in Fig.6.13 (b). In many problems on the system of particles, as in the above radioactive decay problem, it is convenient to work in the centre of mass frame rather than in the laboratory frame of reference. In astronomy, binary (double) stars is a common occurrence. If there are no external forces, the centre of mass of a double star moves like a free particle, as shown in Fig.6.14 (a). The trajectories of the two stars of equal mass are also shown in the figure; they look complicated. If we go to the centre of mass frame, then we find that there the two stars are moving in a circle, about the centre of mass, which is at rest. Note that the position of the stars have to be diametrically opposite to each other [Fig. 6.14(b)]. Thus in our frame of reference, the trajectories of the stars are a combination of (i) uniform motion in a straight line of the centre of mass and (ii) circular orbits of the stars about the centre of mass. As can be seen from the two examples, separating the motion of different parts of a system into motion of the centre of mass and motion about the centre of mass is a very useful technique that helps in understanding the motion of the system. [Figure]\n\nFig. 6.14 (a) Trajectories of two stars, S1 (dotted line) and S2 (solid line) forming a binary system with their centre of mass C in uniform motion. (b) The same binary system, with the centre of mass C at rest. (a) (b)\n\nFig. 6.14   (a)   Trajectories of two stars, S 1  (dotted line) and S 2  (solid line) forming a binary system with their centre of mass C in uniform motion. (b)   The same binary system, with the centre of mass C at rest. [Figure]\n\nAs an example, let us consider the radioactive decay of a moving unstable particle, like the nucleus of radium. A radium nucleus disintegrates into a nucleus of radon and an alpha particle.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.4",
+      "section_title": "6.4   LINEAR MOMENTUM OF A SYSTEM OF PARTICLES",
+      "type": "section",
+      "chunk_index": 2,
+      "image_paths": [],
+      "char_count": 1898
+    },
+    "page_content": "The forces leading to the decay are internal to the system and the external forces on the system are negligible. So the total linear momentum of the system is the same before and after decay. The two particles produced in the decay, the radon nucleus and the alpha particle, move in different directions in such a way that their centre of mass moves along the same path along which the original decaying radium nucleus was moving [Fig. 6.13(a)]. If we observe the decay from the frame of reference in which the centre of mass is at rest, the motion of the particles involved in the decay looks particularly simple; the product particles\n\nmove back to back with their centre of mass remaining at rest as shown in Fig.6.13 (b). In many problems on the system of particles, as in the above radioactive decay problem, it is convenient to work in the centre of mass frame rather than in the laboratory frame of reference. In astronomy, binary (double) stars is a common occurrence. If there are no external forces, the centre of mass of a double star moves like a free particle, as shown in Fig.6.14 (a). The trajectories of the two stars of equal mass are also shown in the figure; they look complicated. If we go to the centre of mass frame, then we find that there the two stars are moving in a circle, about the centre of mass, which is at rest. Note that the position of the stars have to be diametrically opposite to each other [Fig. 6.14(b)]. Thus in our frame of reference, the trajectories of the stars are a combination of (i) uniform motion in a straight line of the centre of mass and (ii) circular orbits of the stars about the centre of mass. As can be seen from the two examples, separating   the motion of different parts of a system into motion  of the centre of mass and motion about the centre of mass   is a very useful technique that helps in understanding the motion of the system.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.4",
+      "section_title": "6.4   LINEAR MOMENTUM OF A SYSTEM OF PARTICLES",
+      "type": "section",
+      "chunk_index": 3,
+      "image_paths": [],
+      "char_count": 318
+    },
+    "page_content": "(a) (b)\n\nFig. 6.13 (a)   A heavy nucleus radium (Ra) splits into a lighter nucleus radon (Rn) and an alpha particle (nucleus of helium atom). The CM of the system is in uniform motion. (b)   The same spliting of the heavy nucleus radium (Ra) with the centre of mass at rest. The two product particles fly back to back.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.5",
+      "section_title": "6.5   VECTOR PRODUCT OF TWO VECTORS",
+      "type": "section",
+      "chunk_index": 0,
+      "image_paths": [],
+      "char_count": 1934
+    },
+    "page_content": "Section 6.5: 6.5   VECTOR PRODUCT OF TWO VECTORS\n\nWe are already familiar with vectors and their use in physics. In chapter 5 (Work, Energy, Power) we defined the scalar product of two vectors. An important physical quantity, work, is defined as a scalar product of two vector quantities, force and displacement. We shall now define another product of two vectors. This product is a vector. Two important quantities in the study of rotational motion, namely, moment of a force and angular momentum, are defined as vector products. A simpler version of the right hand rule is the following : Open up your right hand palm and curl the fingers pointing from   a  to  b . Your stretched thumb points in the direction of  c . It should be remembered that there are two angles between any two vectors   a  and  b  . In Fig. 6.15 (a) or (b) they correspond to  \u03b8  (as shown) and (360 0 \u2013   \u03b8 ). While applying either of the above rules, the rotation should be taken through the smaller angle (<180 0 ) between   a  and  b . It is  \u03b8 here. Because of the cross  (\u00d7)  used to denote the vector product, it is also referred to as cross product. \u2022 Note that scalar product of two vectors is commutative as said earlier,  a . b  =  b.a The vector product, however, is not commutative, i.e. a  \u00d7  b  \u2260   b  \u00d7  a The magnitude of both  a  \u00d7  b  and  b  \u00d7  a  is the same ( sin ab \u03b8   ); also, both of them are perpendicular to the plane of   a  and  b . But the rotation of the right-handed screw in case of a  \u00d7  b   is from   a  to  b , whereas in case of   b  \u00d7  a  it is from  b  to  a . This means the two vectors are in opposite directions. We have\n\nDefinition of Vector Product\n\nA vector product of two vectors  a  and  b  is a vector  c  such that (i) magnitude of  c  =  c  sin ab \u03b8 =  where a and b are magnitudes of   a  and  b  and  \u03b8  is the angle between the two vectors. (ii)   c  is perpendicular to the plane containing a  and  b .",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.5",
+      "section_title": "6.5   VECTOR PRODUCT OF TWO VECTORS",
+      "type": "section",
+      "chunk_index": 1,
+      "image_paths": [
+        "data/processed/images/fig_6_15.png"
+      ],
+      "char_count": 1781
+    },
+    "page_content": "(iii) if we take a right handed screw with its head lying in the plane of   a  and  b  and the screw perpendicular to this plane, and if we turn the head in the direction from   a  to  b , then the tip of the screw advances in the direction of  c . This right handed screw rule is illustrated in Fig. 6.15a. Alternately, if one curls up the fingers of right hand around a line perpendicular to the plane of the vectors   a  and  b  and if the fingers are curled up in the direction from  a  to  b , then the stretched thumb points in the direction of c , as shown in Fig. 6.15b. \u00d7 =   \u2212 \u00d7 a b b a \u2022 Another interesting property of a vector product is its behaviour under reflection. Under reflection (i.e. on taking the plane mirror  image)  we  have\n\n[Figure]\n\nFig. 6.15 (a) Rule of the right handed screw for defining the direction of the vector product of two vectors. (b) Rule of the right hand for defining the direction of the vector product. and  , x x   y y z z \u2192\u2212 \u2192\u2212 \u2192\u2212 . As a result all the components of a vector change sign and thus  , a a \u2192\u2212 b b \u2192\u2212 . What happens to a  \u00d7  b  under reflection? a  \u00d7  b ( ) ( ) \u2192\u2212 \u00d7   \u2212 = \u00d7 a b a b Thus,  a  \u00d7  b  does not change sign under reflection. \u2022 Both scalar and vector products are distributive with respect to vector addition. Thus,\n\n( ) \u00d7 + = \u00d7 + \u00d7 a b c a b a c \u2022 We may write  c  =  a  \u00d7  b  in the component form. For this we first need to obtain some elementary cross products: (i)  a  \u00d7  a  =  0  ( 0  is a null vector, i.e. a vector with zero magnitude) This follows since magnitude of  a  \u00d7  a   is\n\n(a) (b)\n\nFig. 6.15 (a)   Rule of the right handed screw for defining the direction of the vector product of two vectors. (b)   Rule of the right hand for defining the direction of the vector product. 2  sin0 0 a \u00b0 = .",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.5",
+      "section_title": "6.5   VECTOR PRODUCT OF TWO VECTORS",
+      "type": "section",
+      "chunk_index": 2,
+      "image_paths": [],
+      "char_count": 350
+    },
+    "page_content": ".( ) . . + = + a   b c a b a c\n\nSYSTEMS OF PARTICLES AND ROTATIONAL MOTION 103\n\nFrom this follow the results\n\n(i)  \u02c6 \u02c6 \u02c6 \u02c6 \u02c6 \u02c6 , , \u00d7 = \u00d7 = \u00d7 = i i 0 j j 0 k k 0\n\n\u00d7 = \u2212 = \u2212 \u2212\n\na b i j k\n\n(ii)  \u02c6 \u02c6 \u02c6 \u00d7 = i j k\n\nNote that the magnitude of  \u02c6 \u02c6 \u00d7 i j   is sin90 0\n\nNote   \u02c6 \u02c6 \u02c6 7 5 \u00d7 =   \u2212 + + b a i j k   \u22b3\n\nor 1, since  \u02c6 i    and  \u02c6 j   both have unit",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.6",
+      "section_title": "6.6   ANGULAR VELOCITY AND ITS RELATION WITH LINEAR VELOCITY",
+      "type": "section",
+      "chunk_index": 0,
+      "image_paths": [],
+      "char_count": 541
+    },
+    "page_content": "Section 6.6: 6.6   ANGULAR VELOCITY AND ITS RELATION WITH LINEAR VELOCITY\n\nmagnitude and the angle between them is 90 0 . Thus,  \u02c6 \u02c6 \u00d7 i j   is a unit vector. A unit vector\n\nIn this section we shall study what is angular velocity and its role in rotational motion. We have seen that every particle of a rotating body moves in a circle. The linear velocity of the particle is related to the angular velocity. The relation between these two quantities involves a vector product which we learnt about in the last section. Let us go back to Fig.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.6",
+      "section_title": "6.6   ANGULAR VELOCITY AND ITS RELATION WITH LINEAR VELOCITY",
+      "type": "section",
+      "chunk_index": 1,
+      "image_paths": [
+        "data/processed/images/fig_6_16.png"
+      ],
+      "char_count": 1914
+    },
+    "page_content": "6.4. As said above, in rotational motion of a rigid body about a fixed axis, every particle of the body moves in a circle,\n\nperpendicular to the plane of  \u02c6 i   and  \u02c6 j   and\n\nrelated to them by the right hand screw rule is\n\n\u02c6 k  . Hence, the above result. You may verify similarly,\n\n\u02c6 \u02c6 \u02c6 \u02c6 \u02c6 \u02c6 and \u00d7 = \u00d7 = j k i k i j From the rule for commutation of the cross product, it follows:\n\n\u02c6 \u02c6 \u02c6 \u02c6 \u02c6 \u02c6 \u02c6 \u02c6 \u02c6 , , \u00d7 =   \u2212 \u00d7 =   \u2212 \u00d7 =   \u2212 j i k k j i i k j\n\nNote if  \u02c6   \u02c6   \u02c6 ,   , i   j   k  occur cyclically in the above\n\nvector product relation, the vector product is\n\npositive. If  \u02c6   \u02c6   \u02c6 ,   , i   j   k   do not occur in cyclic order,\n\nthe vector product is negative. Now,\n\n\u02c6 \u02c6 \u02c6 \u02c6 \u02c6 \u02c6 ( ) ( ) x y z x y z a a a b b b \u00d7 = + + \u00d7 + + a b i j k i j k\n\n\u02c6 \u02c6 \u02c6 \u02c6 \u02c6 \u02c6 x y x z y x y z z x z y a   b a   b a   b a   b a   b a   b = \u2212 \u2212 + + \u2212 k j k i j i\n\n= + + ( ) ( ) ( ) a   b a   b a   b a   b a   b a   b y z z y z x x z x y y x \u2212 \u2212 \u2212 i j k We have used the elementary cross products in obtaining the above relation. The expression for  a  \u00d7   b   can be put in a determinant form which is easy to remember. \u02c6 \u02c6 \u02c6\n\ni j k a b\n\n\u00d7 =\n\na a a\n\nx y z\n\nb b b\n\nx y z\n\n[Figure]\n\nFig. 6.16 Rotation about a fixed axis. (A particle (P) of the rigid body rotating about the fixed (z-) axis moves in a circle with centre (C) on the axis.)\n\n[Figure]\n\nwhich lies in a plane perpendicular to the axis and has its centre on the axis. In Fig. 6.16 we redraw Fig. 6.4, showing a typical particle (at a point P) of the rigid body rotating about a fixed axis (taken as the z-axis). The particle describes\n\nu\n\nExample 6.4   Find the scalar and vector\n\nFig. 6.16 Rotation about a fixed axis. (A particle ( P ) of the rigid body rotating about the fixed (z-) axis moves in a circle with centre (C) on the axis.)\n\nproducts of two vectors. a  =  and  b =\n\nAnswer\n\nwhich lies in a plane perpendicular to the axis and has its centre on the axis.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.6",
+      "section_title": "6.6   ANGULAR VELOCITY AND ITS RELATION WITH LINEAR VELOCITY",
+      "type": "section",
+      "chunk_index": 2,
+      "image_paths": [],
+      "char_count": 1709
+    },
+    "page_content": "In Fig. 6.16 we redraw Fig. 6.4, showing a typical particle (at a point P) of the rigid body rotating about a fixed axis (taken as the  z -axis). The particle describes\n\n\u02c6 \u02c6 \u02c6 \u02c6 \u02c6 \u02c6 (3 4 5   ) (   2 3   )\n\n= \u2212 + \u2212 + \u2212\n\na   b i j k i j k i i\n\n=   \u2212 \u2212 \u2212\n\n6 4 15\n\n=   \u2212\n\n25\n\n\u02c6 \u02c6 \u02c6\n\ni j k\n\n\u02c6 \u02c6 \u02c6 3 4 5 7 5\n\n\u2212 \u2212\n\n2 1 3\n\na circle with a centre C on the axis. The radius of the circle is  r , the perpendicular distance of the point P from the axis. We also show the linear velocity vector  v  of the particle at P. It is along the tangent at P to the circle. Let P \u2032  be the position of the particle after an interval of time  \u2206 t  (Fig. 6.16). The angle PCP \u2032 describes the angular displacement  \u2206 \u03b8  of the particle in time  \u2206 t . The average angular velocity of the particle over the interval   \u2206 t  is  \u2206 \u03b8 / \u2206 t. As \u2206 t  tends to zero (i.e. takes smaller and smaller values), the ratio  \u2206 \u03b8 / \u2206 t  approaches a limit which is the instantaneous angular velocity d \u03b8 /d t  of the particle at the position P. We denote the instantaneous angular velocity   by   \u03c9   (the Greek letter omega). We know from our study of circular motion that the magnitude of linear velocity   v  of a particle moving in a circle is related to the angular velocity of the particle  \u03c9 by the simple relation  r \u03c5 \u03c9 = , where  r  is the radius of the circle. We observe that at any given instant the relation   v r \u03c9 =  applies to  all particles of the rigid body. Thus for a particle at a perpendicular distance  r i   from the fixed axis, the linear velocity at a given instant  v i  is given by\n\nand points out in the direction in which a right handed screw would advance, if the head of the screw is rotated with the body. (See Fig.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.6",
+      "section_title": "6.6   ANGULAR VELOCITY AND ITS RELATION WITH LINEAR VELOCITY",
+      "type": "section",
+      "chunk_index": 3,
+      "image_paths": [
+        "data/processed/images/fig_6_17.png"
+      ],
+      "char_count": 2086
+    },
+    "page_content": "6.17a). The magnitude of this vector is  d dt \u03c9 \u03b8 = referred as above. [Figure]\n\nFig. 6.17 (a) If the head of a right handed screw rotates with the body, the screw advances in the direction of the angular velocity \u03c9. If the sense (clockwise or anticlockwise) of rotation of the body changes, so does the direction of \u03c9. [Figure]\n\nFig. 6.17 (b) The angular velocity vector \u03c9 is directed along the fixed axis as shown. The linear velocity of the particle at P is v = \u03c9 \u00d7 r. It is  perpendicular to both \u03c9  \u03c9  \u03c9  \u03c9  \u03c9 and r and is  directed along the tangent to the circle described by the particle. Fig. 6.17 (a)   If the head of a right handed screw rotates with the body, the screw advances in the direction of the angular velocity  \u03c9 . If the sense (clockwise or anticlockwise) of rotation of the body changes, so does the direction of  \u03c9 . i i v r \u03c9 = (6.19) The index  i  runs from 1 to  n , where  n  is the total number of particles of the body. For particles on the axis,  0 = r , and hence v  =  \u03c9   r  = 0. Thus, particles on the axis are stationary. This verifies that the axis is  fixed . Note that we use the same angular velocity \u03c9  for all the particles. We therefore, refer to   \u03c9 as the angular velocity of the whole body . We have characterised pure translation of a body by all parts of the body having the same velocity at any instant of time. Similarly, we may characterise pure rotation by all parts of the body having the same angular velocity at any instant of time . Note that this characterisation of the rotation of a rigid body about a fixed axis is  just another way  of saying as in Sec. 6.1 that each particle of the body moves in a circle, which lies in a plane perpendicular to the axis and has the centre on the axis. In our discussion so far the angular velocity appears to be a scalar. In fact, it is a vector. We shall not justify this fact, but we shall accept it. For rotation about a fixed axis, the angular velocity vector lies along the axis of rotation,\n\n[Figure]\n\nWe shall now look at what the vector product \u03c9 \u00d7 r corresponds to. Refer to Fig.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.6",
+      "section_title": "6.6   ANGULAR VELOCITY AND ITS RELATION WITH LINEAR VELOCITY",
+      "type": "section",
+      "chunk_index": 4,
+      "image_paths": [],
+      "char_count": 1745
+    },
+    "page_content": "6.17(b) which is a part of Fig. 6.16 reproduced to show the path of the particle P. The figure shows the vector \u03c9 directed along the fixed (z\u2013) axis and also the position vector  r = OP  of the particle at P of the rigid body with respect to the origin O. Note that the origin is chosen to be on the axis of rotation. Fig. 6.17 (b) The angular velocity vector  \u03c9  is directed along the fixed axis as shown. The linear velocity of the particle at P is  v  =   \u03c9   \u00d7  r . It is  perpendicular to both  \u03c9  \u03c9  \u03c9  \u03c9  \u03c9  and  r  and is  directed along the tangent to the circle described by the particle. We shall now look at what the vector product  \u03c9   \u00d7  r  corresponds to. Refer to Fig. 6.17(b) which is a part of Fig. 6.16 reproduced to show the path of the particle P. The figure shows the vector  \u03c9  directed along the fixed ( z \u2013) axis and also the position vector   r  =  OP    of the particle at P of the rigid body with respect to the origin O. Note that the origin is chosen to be on the axis of rotation. SYSTEMS OF PARTICLES AND ROTATIONAL MOTION 105\n\nNow \u03c9   \u00d7  r =  \u03c9   \u00d7  OP =  \u03c9   \u00d7  (OC + CP) But \u03c9   \u00d7  OC =  0  0 0  0 0  as  \u03c9  \u03c9  \u03c9  \u03c9  \u03c9  is along  OC Hence \u03c9   \u00d7  r =  \u03c9   \u00d7  CP\n\nIf the axis of rotation is fixed, the direction of  \u03c9  \u03c9  \u03c9  \u03c9  \u03c9  and hence, that of  \u03b1  is fixed. In this case the vector equation reduces to a scalar equation\n\n\u03c9 \u03b1   = (6.22)\n\nd\n\nThe vector  \u03c9  \u00d7  CP  is perpendicular to  \u03c9 , i.e. to the  z -axis and also to  CP , the radius of the circle described by the particle at P. It is therefore, along the tangent to the circle at P. Also, the magnitude of   \u03c9  \u00d7  CP  is  \u03c9  (CP) since \u03c9  and  CP  are perpendicular to each other. We shall denote  CP  by  \u22a5 r    and not by  r , as we did earlier. d t",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.7",
+      "section_title": "6.7   TORQUE AND ANGULAR MOMENTUM",
+      "type": "section",
+      "chunk_index": 0,
+      "image_paths": [],
+      "char_count": 334
+    },
+    "page_content": "Section 6.7: 6.7   TORQUE AND ANGULAR MOMENTUM\n\nIn this section, we shall acquaint ourselves with two physical quantities  (torque and angular momentum)  which are defined as vector products of two vectors. These as we shall see, are especially important in the discussion of motion of systems of particles, particularly rigid bodies.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.7",
+      "section_title": "6.7   TORQUE AND ANGULAR MOMENTUM",
+      "type": "section",
+      "chunk_index": 1,
+      "image_paths": [],
+      "char_count": 785
+    },
+    "page_content": "Thus,  \u03c9  \u00d7  r  is a vector of magnitude  \u03c9 r \u22a5 and is along the tangent to the circle described by the particle at P. The linear velocity vector  v at P has the same magnitude and direction. Thus, v  =  \u03c9  \u03c9  \u03c9  \u03c9  \u03c9  \u00d7  r (6.20) In fact, the relation, Eq. (6.20), holds good even for rotation of a rigid body with one point fixed, such as the rotation of the top [Fig. 6.6(a)]. In this case  r  represents the position vector of the particle with respect to the fixed point taken as the origin. We note that  for rotation about a fixed axis, the direction of the vector  \u03c9  does not change with time. Its magnitude may, however, change from instant to instant. For the more general rotation, both the magnitude and the direction of  \u03c9  \u03c9  \u03c9  \u03c9  \u03c9  may change from instant to instant.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.7",
+      "section_title": "6.7   TORQUE AND ANGULAR MOMENTUM",
+      "subsection_id": "6.7.1",
+      "subsection_title": "6.7.1  Moment of force (Torque)",
+      "type": "subsection",
+      "chunk_index": 0,
+      "image_paths": [],
+      "char_count": 1428
+    },
+    "page_content": "Section 6.7 -> 6.7.1  Moment of force (Torque) (6.7.1)\n\nWe have learnt that the motion of a rigid body, in general, is a combination of rotation and translation. If the body is fixed at a point or along a line, it has only rotational motion. We know that force is needed to change the translational state of a body, i.e. to produce linear acceleration. We may then ask, what is the analogue of force in the case of rotational motion? To look into the question in a concrete situation let us take the example of opening or closing of a door. A door is a rigid body which can rotate about a fixed vertical axis passing through the hinges. What makes the door rotate? It is clear that unless a force is applied the door does not rotate. But any force does not do the job. A force applied to the hinge line cannot produce any rotation at all, whereas a force of given magnitude applied at right angles to the door at its outer edge is most effective in producing rotation. It is not the force alone, but how and where the force is applied is important in rotational motion. The rotational analogue of force in linear motion is  moment of force . It is also referred to as  torque  or  couple . (We shall use the words moment of force and torque interchangeably.) We shall first define the moment of force for the special case of a single particle. Later on we shall extend the concept to systems of particles including rigid bodies.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.7",
+      "section_title": "6.7   TORQUE AND ANGULAR MOMENTUM",
+      "subsection_id": "6.7.1",
+      "subsection_title": "6.7.1  Moment of force (Torque)",
+      "type": "subsection",
+      "chunk_index": 1,
+      "image_paths": [],
+      "char_count": 116
+    },
+    "page_content": "We shall also relate it to a change in the state of rotational motion, i.e. is angular acceleration of a rigid body.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.7",
+      "section_title": "6.7   TORQUE AND ANGULAR MOMENTUM",
+      "subsection_id": "6.6.1",
+      "subsection_title": "6.6.1  Angular acceleration",
+      "type": "subsection",
+      "chunk_index": 0,
+      "image_paths": [
+        "data/processed/images/fig_6_18.png"
+      ],
+      "char_count": 1267
+    },
+    "page_content": "Section 6.7 -> 6.6.1  Angular acceleration (6.6.1)\n\nYou may have noticed that we are developing the study of rotational motion along the lines of the study of translational motion with which we are already familiar. Analogous to the kinetic variables of linear displacement  (s)  and velocity ( v ) in translational motion, we have angular displacement ( \u03b8 ) and angular velocity ( \u03c9 ) in rotational motion. It is then natural to define in rotational motion the concept of angular acceleration in analogy with linear acceleration defined as the time rate of change of velocity in translational motion. We define angular acceleration  \u03b1  as the time rate of change of angular velocity. Thus,\n\nd t = \u03c9 \u03b1 (6.21)\n\nd\n\n[Figure]\n\nFig. 6.18 \u03c4 =  \u03c4 =  \u03c4 =  \u03c4 =  \u03c4 = r \u00d7 F, \u03c4 \u03c4 \u03c4 \u03c4 \u03c4 is perpendicular to the plane containing r and F, and its direction is given by the right handed screw rule. [Figure]\n\nIf a force acts on a single particle at a point P whose position with respect to the origin O is given by the position vector r (Fig. 6.18), the moment of the force acting on the particle with respect to the origin O is defined as the vector product \u03c4 = r \u00d7 F (6.23) The moment of force (or torque) is a vector quantity. The symbol \u03c4 \u03c4 \u03c4 \u03c4 \u03c4 stands for the Greek letter tau.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.7",
+      "section_title": "6.7   TORQUE AND ANGULAR MOMENTUM",
+      "subsection_id": "6.6.1",
+      "subsection_title": "6.6.1  Angular acceleration",
+      "type": "subsection",
+      "chunk_index": 1,
+      "image_paths": [],
+      "char_count": 1169
+    },
+    "page_content": "The magnitude of \u03c4 \u03c4 \u03c4 \u03c4 \u03c4 is \u03c4 = r F sin\u03b8 (6.24a) where r is the magnitude of the position vector r, i.e. the length OP, F is the magnitude of force F and \u03b8 is the angle between r and F as shown. Moment of force has dimensions M L2 T -2. Its dimensions are the same as those of work or energy. It is, however, a very different physical quantity than work. Moment of a force is a vector, while work is a scalar. The SI unit of moment of force is newton metre (N m). The magnitude of the moment of force may be written\n\nof the line of action of  F  from the origin and\n\n( sin   ) F F \u03b8 \u22a5 = is the component of  F  in the direction perpendicular to  r . Note that  \u03c4  = 0 if r  = 0,  F  = 0 or  \u03b8  = 0 0  or 180 0  . Thus, the moment of a force vanishes if either the magnitude of the force is zero, or if the line of action of the force passes through the origin. One may note that since   r   \u00d7   F  is a vector product, properties of a vector product of two vectors apply to it. If the direction of  F  is reversed, the direction of the moment of force is reversed. If directions of both  r  and  F  are reversed, the direction of the moment of force remains the same.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.7",
+      "section_title": "6.7   TORQUE AND ANGULAR MOMENTUM",
+      "subsection_id": "6.7.2",
+      "subsection_title": "6.7.2  Angular momentum of a particle",
+      "type": "subsection",
+      "chunk_index": 0,
+      "image_paths": [],
+      "char_count": 6514
+    },
+    "page_content": "Section 6.7 -> 6.7.2  Angular momentum of a particle (6.7.2)\n\nJust as the moment of a force is the rotational analogue of force in linear motion, the quantity angular momentum is the rotational analogue of linear momentum. We shall first define angular momentum for the special case of a single particle and look at its usefulness in the context of single particle motion. We shall then extend the definition of angular momentum to systems of particles including rigid bodies. Like moment of a force, angular momentum is also a vector product. It could also be referred to as moment of (linear) momentum. From this term one could guess how angular momentum is defined. Consider a particle of mass  m  and linear momentum  p  at a position  r  relative to the origin O. The angular momentum  l  of the particle with respect to the origin O is defined to be l  = r  \u00d7  p (6.25a) The magnitude of the angular momentum vector is\n\nFig. 6.18 \u03c4 =  \u03c4 =  \u03c4 =  \u03c4 =  \u03c4 =  r  \u00d7  F ,  \u03c4 \u03c4 \u03c4 \u03c4 \u03c4  is perpendicular to the plane containing  r   and  F , and its direction is given by the right handed screw rule. If a force acts on a single particle at a point P whose position with respect to the origin O is given by the position vector  r  (Fig. 6.18), the moment of the force acting on the particle with respect to the origin O is defined as the vector product \u03c4  =  r   \u00d7  F (6.23) The moment of force (or torque) is a vector quantity. The symbol  \u03c4 \u03c4 \u03c4 \u03c4 \u03c4  stands for the Greek letter  tau . The magnitude of  \u03c4 \u03c4 \u03c4 \u03c4 \u03c4  is \u03c4   =  r F  sin \u03b8 (6.24a) where  r  is the magnitude of the position vector r , i.e. the length OP,  F  is the magnitude of force F  and  \u03b8   is the angle between  r  and  F  as shown. Moment of force has dimensions M L 2  T  -2 . Its dimensions are the same as those of work or energy. It is, however, a very different physical quantity than work. Moment of a force is a vector, while work is a scalar. The SI unit of moment of force is newton metre (N m). The magnitude of the moment of force may be written\n\nsin l r   p = \u03b8 (6.26a) where  p  is the magnitude of  p  and  \u03b8  is the angle between  r  and  p . We may write\n\nl r   p \u22a5 =  or  r   p \u22a5                                   (6.26b)\n\nwhere  r \u22a5  (=  r  sin \u03b8 ) is the perpendicular distance of the directional line of   p  from the origin and\n\n( sin   ) p p \u03b8 \u22a5 =  is the component of  p  in a direction perpendicular to  r . We expect the angular momentum to be zero ( l  = 0), if the linear momentum vanishes ( p  = 0), if the particle is at the origin ( r  = 0), or if the directional line of   p passes through the origin  \u03b8  = 0 0  or 180 0 . (   sin   ) r F r   F \u03c4 \u03b8 \u22a5 = = (6.24b)\n\nor  sin r   F rF \u03c4 \u03b8 \u22a5 = = (6.24c)\n\nwhere  r \u22a5  =  r  sin \u03b8  is the perpendicular distance\n\nSYSTEMS OF PARTICLES AND ROTATIONAL MOTION 107\n\nThe physical quantities, moment of a force and angular momentum, have an important relation between them. It is the rotational analogue of the relation between force and linear momentum. For deriving the relation in the context of a single particle, we differentiate\n\nAn experiment with the bicycle rim\n\nTake  a bicycle rim and extend its axle on both sides. Tie  two s   t   r   i   n   g   s at both ends A and B, as  shown in  the a d j o i n i n g figure. Hold both  the s   t   r   i   n   g   s together in one hand such that the rim is vertical. If you leave one string, the rim will tilt. Now keeping the rim in vertical position with both the strings in one hand, put the wheel in fast rotation around the axle with the other hand. Then leave one string, say B, from your hand, and observe what happens. The rim keeps rotating in a vertical plane and the plane of rotation turns around the string A which you are holding. We say that the axis of rotation of the rim or equivalently its angular momentum precesses about the string A. The rotating rim gives rise to an angular momentum. Determine the direction of this angular momentum. When you are holding the rotating rim with string A, a torque is generated. (We leave it to you to find out how the torque is generated and what its direction is.) The effect of the torque on the angular momentum is to make it precess around an axis perpendicular to both the angular momentum and the torque. Verify all these statements. l    =  r   \u00d7   p  with respect to time,\n\nr p d d   ( ) d d t t = \u00d7 l\n\nApplying the product rule for differentiation to the right hand side,\n\nr p r p p r d d d ( ) d d d t t t \u00d7 = \u00d7 + \u00d7\n\nNow, the velocity of the particle is  v  =  d r / dt and  p  =  m  v\n\nInitially After\n\nBecause of this  d 0, d m t   \u00d7 = \u00d7 = r p v v\n\nas the vector product of two parallel vectors vanishes. Further, since d p  /   d t  =  F ,\n\nr p r F \u00d7 = \u00d7 = d d t t\n\nd d t   ( ) r p \u00d7 =  \u03c4\n\nHence\n\nor   (6.27)\n\nThus, the time rate of change of the angular momentum of a particle is equal to the torque acting on it. This is the rotational analogue of the equation  F  = d p /d t , which expresses Newton\u2019s second law for the translational motion of a single particle. Torque and angular momentum for a system of particles\n\nTo get the total angular momentum of a system of particles about a given point we need to add vectorially the angular momenta of individual particles. Thus, for a system of  n  particles,\n\nparticle has mass  m i  and velocity  v i ) We may write the total angular momentum of a system of particles as\n\nThe angular momentum of the  i th    particle is given by l i  =  r i  \u00d7  p i where  r i  is the position vector of the  i th  particle with respect to a given origin and  p  = ( m i v i ) is the linear momentum of the particle. (The\n\nThis is a generalisation of the definition of angular momentum (Eq. 6.25a) for a single particle to a system of particles. Using Eqs. (6.23) and (6.25b), we get\n\n(6.25b)\n\nNote that like Eq.(6.17), Eq.(6.28b) holds good for any system of particles, whether it is a rigid body or its individual particles have all kinds of internal motion. d d d d d d L t t t i i = ( )  = =  \u2211 \u2211 l l \u03c4 (6.28a)\n\nwhere  \u03c4 i  is the torque acting on the  i th  particle;\n\ni i i = \u00d7 r F \u03c4 The force  F i  on the  i th  particle is the vector\n\nConservation of angular momentum\n\nIf  \u03c4 ext   =  0 , Eq. (6.28b) reduces to\n\nsum of external forces  F i ext\n\nacting on the particle\n\nand the internal forces  int i F  exerted on it by the\n\nor          L  = constant. (6.29a) Thus, if the total external torque on a system of particles is zero, then the total angular momentum of the system is conserved, i.e. remains constant.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.7",
+      "section_title": "6.7   TORQUE AND ANGULAR MOMENTUM",
+      "subsection_id": "6.7.2",
+      "subsection_title": "6.7.2  Angular momentum of a particle",
+      "type": "subsection",
+      "chunk_index": 1,
+      "image_paths": [],
+      "char_count": 531
+    },
+    "page_content": "Eq. (6.29a) is equivalent to three scalar equations, L x  = K 1 , L y  = K 2  and L z  = K 3 (6.29 b) Here  K 1 ,  K 2  and  K 3  are constants;  L x ,  L y  and L z  are the components of the total angular momentum vector  L  along the  x,y  and  z  axes respectively. The statement that the total angular momentum is conserved means that each of these three components is conserved. Eq. (6.29a) is the rotational analogue of Eq. (6.18a), i.e. the conservation law of the total linear momentum for a system of  particles. Like Eq.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.7",
+      "section_title": "6.7   TORQUE AND ANGULAR MOMENTUM",
+      "subsection_id": "6.7.2",
+      "subsection_title": "6.7.2  Angular momentum of a particle",
+      "type": "subsection",
+      "chunk_index": 2,
+      "image_paths": [],
+      "char_count": 1512
+    },
+    "page_content": "(6.18a), it has applications in many practical situations. We shall look at a few of the interesting applications later on in this chapter. other particles of the system. We may therefore separate the contribution of the external and the internal forces to the total torque\n\n= = \u00d7 \u2211 \u2211 i i i i i r F \u03c4        \u03c4  as\n\n= + ext int \u03c4    \u03c4       \u03c4 ,\n\ni = \u00d7 \u2211 r F \u03c4\n\nwhere     ext i i ext\n\nand int int = \u00d7 \u2211 r F i i i \u03c4\n\nWe shall assume not only Newton\u2019s third law of motion, i.e. the forces between any two particles of the system are equal and opposite, but also that these forces are directed along the line joining the two particles. In this case the contribution of the internal forces to the total torque on the system is zero, since the torque resulting from each action- reaction pair of forces is zero. We thus have,  \u03c4 int  = 0  and therefore  \u03c4    =  \u03c4 \u03c4 \u03c4 \u03c4 \u03c4 ext . u\n\nExample 6.5   Find the torque of a force\n\nSince  =  \u2211 i \u03c4        \u03c4   , it follows from Eq. (6.28a)\n\n+   \u2013   about the origin. The force acts on a particle whose position vector is   . that\n\nd d L t ext =  \u03c4 (6.28 b)\n\nAnswer    Here   r i j k \u02c6 \u02c6 \u02c6 = \u2212 +     and  F i j k \u02c6 \u02c6 \u02c6 7 3 5 = + \u2212 . We shall use the determinant rule to find the torque  \u03c4   =  r  \u00d7 F\n\nThus,  the time rate of the total angular momentum of a system of particles about a point   (taken as the origin of our frame of reference)   is equal to the sum of the external torques  (i.e. the torques due to external forces) acting on the system taken about the same point .",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.7",
+      "section_title": "6.7   TORQUE AND ANGULAR MOMENTUM",
+      "subsection_id": "6.7.2",
+      "subsection_title": "6.7.2  Angular momentum of a particle",
+      "type": "subsection",
+      "chunk_index": 3,
+      "image_paths": [
+        "data/processed/images/fig_6_19.png"
+      ],
+      "char_count": 1491
+    },
+    "page_content": "Eq. (6.28 b) is the generalisation of the single particle case of Eq. (6.23) to a system of particles. Note that when we have only one particle, there are no internal forces or torques. Eq.(6.28 b) is the rotational analogue of\n\nor  \u22b3\n\nExample 6.6   Show that the angular momentum about any point of a single particle moving with constant velocity remains constant throughout the motion. u\n\nd d P F t ext = (6.17)\n\nL d 0 d t   =\n\nSYSTEMS OF PARTICLES AND ROTATIONAL MOTION 109\n\nAnswer  Let the particle with velocity  v   be at point P  at some instant  t. We want to calculate the angular momentum of the particle about an arbitrary point O. acceleration nor angular acceleration. This means (1) the total force, i.e. the vector sum of the forces, on the rigid body is zero;\n\n= \u2211 ... n i i\n\nF F F F 1 2 1 + + + = =\n\n[Figure]\n\nFig 6.19\n\n[Figure]\n\nThe angular momentum is l = r \u00d7 mv. Its magnitude is mvr sin\u03b8, where \u03b8 is the angle between r and v as shown in Fig. 6.19. Although the particle changes position with time, the line of direction of v remains the same and hence OM = r sin \u03b8. is a constant. Further, the direction of l is perpendicular to the plane of r and v. It is into the page of the figure.This direction does not change with time. Thus, l remains the same in magnitude and direction and is therefore conserved. Is there any external torque on the particle? \u22b3\n\nIf the total force on the body is zero, then the total linear momentum of the body does not change with time. Eq.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.7",
+      "section_title": "6.7   TORQUE AND ANGULAR MOMENTUM",
+      "subsection_id": "6.7.2",
+      "subsection_title": "6.7.2  Angular momentum of a particle",
+      "type": "subsection",
+      "chunk_index": 4,
+      "image_paths": [],
+      "char_count": 352
+    },
+    "page_content": "(6.30a) gives the condition for the translational equilibrium of the body. (2) The total torque, i.e. the vector sum of the torques on the rigid body is zero,\n\nn 0 \u03c4     \u03c4           \u03c4          \u03c4 (6.30b)\n\n= \u2211 ... n i i\n\n1 2 1 + + + = =\n\nIf the total torque on the rigid body is zero, the total angular momentum of the body does not change with time. Eq.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.7",
+      "section_title": "6.7   TORQUE AND ANGULAR MOMENTUM",
+      "subsection_id": "6.7.2",
+      "subsection_title": "6.7.2  Angular momentum of a particle",
+      "type": "subsection",
+      "chunk_index": 5,
+      "image_paths": [],
+      "char_count": 725
+    },
+    "page_content": "(6.30 b) gives the condition for the rotationa l equilibrium of the body. One may raise a question, whether the rotational equilibrium condition [Eq. 6.30(b)] remains valid, if the origin with respect to which the torques are taken is shifted. One can show that if the translational equilibrium condition [Eq. 6.30(a)] holds for a rigid body, then such a shift of origin does not matter, i.e. the rotational equilibrium condition is independent of the location of the origin about which the torques are taken. Example 6.7 gives a proof of this result in a special case of a couple, i.e. two forces acting on a rigid body in translational equilibrium. The generalisation of this result to n  forces is left as an exercise. Eq.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.7",
+      "section_title": "6.7   TORQUE AND ANGULAR MOMENTUM",
+      "subsection_id": "6.7.2",
+      "subsection_title": "6.7.2  Angular momentum of a particle",
+      "type": "subsection",
+      "chunk_index": 6,
+      "image_paths": [],
+      "char_count": 696
+    },
+    "page_content": "(6.30a) and Eq. (6.30b), both, are vector equations. They are equ ivalent to three scalar equations each. Eq. (6.30a) corresponds to\n\nThe angular momentum is  l  =  r   \u00d7   m v . Its magnitude is  mvr  sin \u03b8 , where  \u03b8  is the angle between  r  and  v  as shown in Fig. 6.19. Although the particle changes position with time, the line of direction of  v  remains the same and hence OM =  r sin   \u03b8 . is a constant. Further, the direction of  l  is perpendicular to the plane of  r  and  v . It is into the page of the figure.This direction does not change with time. Thus,  l  remains the same in magnitude and direction and is therefore conserved. Is there any external torque on the particle? \u22b3",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.8",
+      "section_title": "6.8   EQUILIBRIUM OF A RIGID BODY",
+      "type": "section",
+      "chunk_index": 0,
+      "image_paths": [],
+      "char_count": 2741
+    },
+    "page_content": "Section 6.8: 6.8   EQUILIBRIUM OF A RIGID BODY\n\nWe are now going to concentrate on the motion of rigid bodies rather than on the motion of general systems of particles. We shall recapitulate what effect the external forces have on a rigid body. (Henceforth we shall omit the adjective \u2018external \u2019  because unless stated otherwise, we shall deal with only external forces and torques.) The forces change the translational state of the motion of the rigid body, i.e. they change its total linear momentum in accordance with Eq. (6.17). But this is not the only effect the forces have. The total torque on the body may not vanish. Such a torque changes the rotational state of motion of the rigid body, i.e. it changes the total angular momentum of the body in accordance with Eq. (6.28 b). A rigid body is said to be in mechanical equilibrium, if both its linear momentum and angular momentum are not changing with time, or equivalently, the body has neither linear\n\nn =\n\n= \u2211 0\n\nF ix i\n\n1 ,  F iy i\n\nwhere  F ix ,  F iy  and  F iz  are respectively the  x, y  and z  components of the forces  F i . Similarly, Eq. (6.30b) is equivalent to three scalar equations\n\nn =\n\nn =\n\n= \u2211 0\n\n= \u2211 0\n\n1 \u03c4 ,  iy i\n\nix i\n\nwhere  \u03c4 ix ,  \u03c4 iy   and   \u03c4 iz  are respectively the  x, y  and z  components of the torque  \u03c4 i  . Eq. (6.31a) and (6.31b) give six independent conditions to be satisfied for mechanical\n\nn 0 (6.30a)\n\nn =\n\nn =\n\n= \u2211 0\n\n= \u2211 0\n\n1  and F iz i\n\n1   (6.31a)\n\n1 \u03c4  and        (6.31b)\n\nequilibrium of a rigid body. In a number of problems all the forces acting on the body are coplanar. Then we need only three conditions to be satisfied for mechanical equilibrium. Two of these conditions correspond to translational equilibrium; the sum of the components of the forces along any two perpendicular axes in the plane must be zero. The third condition corresponds to rotational equilibrium. The sum of the components of the torques along any axis perpendicular to the plane of the forces must be zero. The conditions of equilibrium of a rigid body may be compared with those for a particle, which we considered in earlier chapters. Since consideration of rotational motion does not apply to a particle, only the conditions for translational equilibrium (Eq. 6.30 a) apply to a particle. Thus, for equilibrium of a particle the vector sum of all the forces on it must be zero. Since all these forces act on the single particle, they must be concurrent. Equilibrium under concurrent forces was discussed in the earlier chapters. A body may be in partial equilibrium, i.e., it may be in translational equilibrium and not in rotational equilibrium, or it may be in rotational equilibrium and not in translational equilibrium. Consider a light (i.e.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.8",
+      "section_title": "6.8   EQUILIBRIUM OF A RIGID BODY",
+      "type": "section",
+      "chunk_index": 1,
+      "image_paths": [
+        "data/processed/images/fig_6_20.png"
+      ],
+      "char_count": 2964
+    },
+    "page_content": "of negligible mass) rod (AB) as shown in Fig. 6.20(a). At the two ends (A and B) of which two parallel forces, both  equal in magnitude and acting along same direction are applied perpendicular to the rod. [Figure]\n\nThe force at B in Fig. 6.20(a) is reversed in Fig. 6.20(b). Thus, we have the same rod with two forces of equal magnitude but acting in opposite diretions applied perpendicular to the rod, one at end A and the other at end B. Here the moments of both the forces are equal, but they are not opposite; they act in the same sense and cause anticlockwise rotation of the rod. The total force on the body is zero; so the body is in translational equilibrium; but it is not in rotational equilibrium. Although the rod is not fixed in any way, it undergoes pure rotation (i.e. rotation without translation). A pair of forces of equal magnitude but acting in opposite directions with different lines of action is known as a couple or torque. A couple produces rotation without translation. When we open the lid of a bottle by turning it, our fingers are applying a couple to the lid [Fig. 6.21(a)]. Another known example is a compass needle in the earth\u2019s magnetic field as shown in the Fig. 6.21(b). The earth\u2019s magnetic field exerts equal forces on the north and south poles. The force on the North Pole is towards the north, and the force on the South Pole is toward the south. Except when the needle points in the north-south direction; the two forces do not have the same line of action. Thus there is a couple acting on the needle due to the earth\u2019s magnetic field. The force at B in Fig. 6.20(a) is reversed in Fig. 6.20(b). Thus, we have the same rod with two forces of equal magnitude but acting in opposite diretions applied perpendicular to the rod, one at end A and the other at end B. Here the moments of both the forces are equal, but they are not opposite; they act in the same sense and cause anticlockwise rotation of the rod. The total force on the body is zero; so the body is in translational equilibrium; but it is not in rotational equilibrium. Although the rod is not fixed in any way, it undergoes pure rotation (i.e. rotation without translation). A pair of forces of equal magnitude but acting in opposite directions with different lines of action is known as a  couple  or  torque . A couple produces rotation without translation. When we open the lid of a bottle by turning it, our fingers are applying a couple to the lid [Fig. 6.21(a)]. Another known example is a compass needle in the earth\u2019s magnetic field as shown in the Fig. 6.21(b). The earth\u2019s magnetic field exerts equal forces on the north and south poles. The force on the North Pole is towards the north, and the force on the South Pole is toward the south. Except when the needle points in the north-south direction; the two forces do not have the same line of action. Thus there is a  couple  acting on the needle due to the earth\u2019s magnetic field. [Figure]\n\nFig.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.8",
+      "section_title": "6.8   EQUILIBRIUM OF A RIGID BODY",
+      "type": "section",
+      "chunk_index": 2,
+      "image_paths": [
+        "data/processed/images/fig_6_21.png",
+        "data/processed/images/fig_6_20.png"
+      ],
+      "char_count": 449
+    },
+    "page_content": "6.20 (a)\n\n[Figure]\n\nFig. 6.21(a) Our fingers apply a couple to turn the lid. Let C be the midpoint of AB, CA = CB =  a . the moment of the forces at A and B will both be equal in magnitude ( aF  ), but opposite in sense as shown. The net moment on the rod will be zero. The system will be in rotational equilibrium, but it will not be in translational\n\nequilibrium;  F 0 \u2260 \u2211\n\nFig. 6.21(a)   Our fingers apply a couple to turn the lid. [Figure]\n\nFig.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.8",
+      "section_title": "6.8   EQUILIBRIUM OF A RIGID BODY",
+      "type": "section",
+      "chunk_index": 3,
+      "image_paths": [],
+      "char_count": 377
+    },
+    "page_content": "6.20 (b)\n\nSYSTEMS OF PARTICLES AND ROTATIONAL MOTION 111\n\nlength. This point is called the fulcrum. A see- saw on the children\u2019s playground is a typical example of a lever. Two forces  F 1  and  F 2 , parallel to each other and usually perpendicular to the lever, as shown here, act on the lever at distances  d 1  and  d 2  respectively from the fulcrum as shown in Fig. 6.23.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.8",
+      "section_title": "6.8   EQUILIBRIUM OF A RIGID BODY",
+      "type": "section",
+      "chunk_index": 4,
+      "image_paths": [
+        "data/processed/images/fig_6_21.png"
+      ],
+      "char_count": 149
+    },
+    "page_content": "[Figure]\n\nFig. 6.21(b) The Earth\u2019s magnetic field exerts equal and opposite forces on the poles of a compass needle. These two  forces form a couple.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.8",
+      "section_title": "6.8   EQUILIBRIUM OF A RIGID BODY",
+      "type": "section",
+      "chunk_index": 5,
+      "image_paths": [
+        "data/processed/images/fig_6_22.png"
+      ],
+      "char_count": 1838
+    },
+    "page_content": "[Figure]\n\nFig. 6.22\n\n[Figure]\n\nConsider a couple as shown in Fig. 6.22 acting on a rigid body. The forces F and -F act respectively at points B and A. These points have position vectors r1 and r2 with respect to origin O. Let us take the moments of the forces about the origin. The moment of the couple = sum of the moments of the two forces making the couple = r1 \u00d7 (\u2013F) + r2 \u00d7 F = r2 \u00d7 F \u2013 r1 \u00d7 F = (r2\u2013r1) \u00d7 F But r1 + AB = r2, and hence AB = r2 \u2013 r1. The moment of the couple, therefore, is AB \u00d7 F. Clearly this is independent of the origin, the point about which we took the moments of the forces. \u22b3\n\nThe lever is a system in mechanical equilibrium. Let  R  be the reaction of the support at the fulcrum;  R  is directed opposite to the forces   F 1  and  F 2 . For translational equilibrium,\n\nu\n\nExample 6.7   Show that moment of a couple does not depend on the point about which you take the moments. R  \u2013  F 1  \u2013  F 2  = 0 (i)\n\nAnswer\n\nFor considering rotational equilibrium we take the moments about the fulcrum; the sum of moments must be zero, d 1 F 1  \u2013  d 2 F 2  = 0 (ii) Normally the anticlockwise (clockwise) moments are taken to be positive (negative). Note R  acts at the fulcrum itself and has zero moment about the fulcrum. In the case of the lever force  F 1  is usually some weight to be lifted. It is called the  load  and its distance from the fulcrum  d 1  is called the load arm . Force  F 2  is the  effort  applied to lift the load; distance  d 2  of the effort from the fulcrum is the  effort arm. Eq. (ii) can be written as d 1 F 1  =   d 2  F 2 (6.32a) or load arm   \u00d7  load = effort arm   \u00d7  effort The above equation expresses the principle of moments for a lever. Incidentally the ratio F 1 / F 2  is called the Mechanical Advantage (M.A.);\n\nConsider a couple as shown in Fig. 6.22 acting on a rigid body.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.8",
+      "section_title": "6.8   EQUILIBRIUM OF A RIGID BODY",
+      "type": "section",
+      "chunk_index": 6,
+      "image_paths": [],
+      "char_count": 931
+    },
+    "page_content": "The forces  F  and - F  act respectively at points B and A. These points have position vectors  r 1  and  r 2  with respect to origin O. Let us take the moments of the forces about the origin. The moment of the couple = sum of the moments of the two forces making the couple =  r 1   \u00d7  (\u2013 F)  +  r 2   \u00d7  F =  r 2   \u00d7  F  \u2013  r 1   \u00d7  F = ( r 2 \u2013 r 1 )   \u00d7  F But  r 1  +  AB  =  r 2 , and hence  AB  =  r 2  \u2013  r 1 . The moment of the couple, therefore, is AB   \u00d7  F. Clearly this is independent of the origin, the point about which we took the moments of the forces. \u22b3\n\nF d F d = (6.32b)\n\n1 2\n\nM.A. =\n\n2 1\n\nIf the effort arm  d 2  is larger than the load arm, the mechanical advantage is greater than one. Mechanical advantage greater than one means that a small effort can be used to lift a large load. There are several examples of a lever around you besides the see-saw. The beam of a balance is a lever. Try to find more such",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.8",
+      "section_title": "6.8   EQUILIBRIUM OF A RIGID BODY",
+      "subsection_id": "6.8.1",
+      "subsection_title": "6.8.1  Principle of moments An ideal lever is essentially a light (i.e. of negligible mass) rod pivoted at a point along its",
+      "type": "subsection",
+      "chunk_index": 0,
+      "image_paths": [
+        "data/processed/images/fig_6_23.png"
+      ],
+      "char_count": 557
+    },
+    "page_content": "Section 6.8 -> 6.8.1  Principle of moments An ideal lever is essentially a light (i.e. of negligible mass) rod pivoted at a point along its (6.8.1)\n\n[Figure]\n\nFig. 6.23\n\nexamples and identify the fulcrum, the effort and effort arm, and the load and the load arm of the lever in each case. You may easily show that the principle of moment holds even when the parallel forces   F 1 and  F 2  are not perpendicular, but act at some angle, to the lever. The CG of the cardboard is so located that the total torque on it due to the forces  m 1 g ,  m 2 g \u2026. etc.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.8",
+      "section_title": "6.8   EQUILIBRIUM OF A RIGID BODY",
+      "subsection_id": "6.8.1",
+      "subsection_title": "6.8.1  Principle of moments An ideal lever is essentially a light (i.e. of negligible mass) rod pivoted at a point along its",
+      "type": "subsection",
+      "chunk_index": 1,
+      "image_paths": [],
+      "char_count": 270
+    },
+    "page_content": "is zero. If   r i  is the position vector of the  i th particle of an extended body with respect to its CG, then the torque about the CG, due to the force of gravity on the particle  is  \u03c4 i   =  r i  \u00d7  m i  g . The total gravitational torque about the CG is zero, i.e.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.8",
+      "section_title": "6.8   EQUILIBRIUM OF A RIGID BODY",
+      "subsection_id": "6.8.2",
+      "subsection_title": "6.8.2  Centre of gravity",
+      "type": "subsection",
+      "chunk_index": 0,
+      "image_paths": [],
+      "char_count": 1509
+    },
+    "page_content": "Section 6.8 -> 6.8.2  Centre of gravity (6.8.2)\n\n\u03c4 \u03c4 g i i i m = = \u00d7 = \u2211 \u2211 r g 0 (6.33)\n\nMany of you may have the experience of balancing your notebook on the tip of a finger. Figure 6.24 illustrates a similar experiment that you can easily perform. Take an irregular- shaped cardboard having mass  M  and a narrow tipped object like a pencil. You can locate by trial and error a point G on the cardboard where it can be balanced on the tip of the pencil. (The cardboard remains horizontal in this position.) This point of balance is the centre of gravity (CG) of the cardboard. The tip of the pencil provides a vertically upward force due to which the cardboard is in mechanical equilibrium. As shown in the Fig. 6.24, the reaction of the tip is equal and opposite to  M g  and hence the cardboard is in translational equilibrium. It is also in rotational equilibrium; if it were not so, due to the unbalanced torque it would tilt and fall. There are torques on the card board due to the forces of gravity like  m 1 g ,  m 2 g  \u2026. etc, acting on the individual particles that make up the cardboard. We may therefore, define the CG of a body as that point where the total gravitational torque on the body is zero. We notice that in Eq. (6.33),  g  is the same for all particles, and hence it comes out of the summation. This gives, since  g  is non-zero,\n\n\u2211 m i   i r    =  0 . Remember that the position vectors\n\n( r i ) are taken with respect to the CG. Now, in accordance with the reasoning given below Eq.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.8",
+      "section_title": "6.8   EQUILIBRIUM OF A RIGID BODY",
+      "subsection_id": "6.8.2",
+      "subsection_title": "6.8.2  Centre of gravity",
+      "type": "subsection",
+      "chunk_index": 1,
+      "image_paths": [
+        "data/processed/images/fig_6_27.png",
+        "data/processed/images/fig_6_16.png",
+        "data/processed/images/fig_6_25.png",
+        "data/processed/images/fig_6_26.png",
+        "data/processed/images/fig_6_24.png"
+      ],
+      "char_count": 6180
+    },
+    "page_content": "(6.4a) in Sec. 6.2, if the sum is zero, the origin must be the centre of mass of the body. Thus, the centre of gravity of the body coincides with the centre of mass in uniform gravity or gravity-\n\n[Figure]\n\nFig. 6.24 Balancing a cardboard on the tip of a pencil. The point of support, G, is the centre of gravity. [Figure]\n\nFig. 6.25 Determining the centre of gravity of a body of irregular shape. The centre of gravity G lies on the vertical AA1 through the point of suspension of the body A. Fig. 6.25   Determining the centre of gravity of a body of irregular shape. The centre of gravity G lies on the vertical AA 1  through the point of suspension of the body A. Fig. 6.24 Balancing a cardboard on the tip of a pencil. The point of support,  G , is the centre of gravity. SYSTEMS OF PARTICLES AND ROTATIONAL MOTION 113\n\nfree space. We note that this is true because the body being small,   g  does not vary from one point of the body to the other. If the body is so extended that  g  varies from part to part of the body, then the centre of gravity and centre of mass will not coincide. Basically, the two are different concepts. The centre of mass has nothing to do with gravity. It depends only on the distribution of mass of the body. In Sec. 6.2 we found out the position of the centre of mass of several regular, homogeneous objects. Obviously the method used there gives us also the centre of gravity of these bodies, if they are small enough. Figure 6.25 illustrates another way of determining the CG of an irregular shaped body like a cardboard. If you suspend the body from some point like A, the vertical line through A passes through the CG. We mark the vertical AA 1 . We then suspend the body through other points like B and C. The intersection of the verticals gives the CG. Explain why the method works. Since the body is small enough, the method allows us to determine also its centre of mass. = 30 cm, PG = 5 cm, AK 1 = BK 2  = 10 cm and K 1 G = K 2 G = 25 cm. Also,  W = weight of the rod = 4.00 kg and  W  1 = suspended load = 6.00 kg; R 1  and  R 2  are the normal reactions of the support at the knife edges. For translational equilibrium of the rod, R 1 +R 2   \u2013W 1   \u2013W  = 0 (i) Note  W 1  and  W  act vertically down and R 1 and R 2  act vertically up. For considering rotational equilibrium, we take moments of the forces. A convenient point to take moments about is G. The moments of R 2  and W 1  are anticlockwise (+ve), whereas the moment of R 1  is clockwise (-ve). For rotational equilibrium, \u2013R 1  (K 1 G) +  W 1  (PG) +  R 2  (K 2 G) = 0 (ii) It is given that  W  = 4.00 g  N and  W 1  = 6.00 g N, where  g  = acceleration due to gravity. We take  g  = 9.8 m/s 2 . With numerical values inserted, from (i) R 1  +  R 2  \u2013 4.00 g  \u2013 6.00 g  = 0 or  R 1  +  R 2  = 10.00 g   N (iii)                = 98.00 N From (ii), \u2013 0.25  R 1  + 0.05  W 1  + 0.25  R 2  = 0 or  R 1  \u2013  R 2  = 1.2 g   N = 11.76 N (iv) From (iii) and (iv),   R 1  = 54.88 N, R 2  = 43.12 N Thus the reactions of the support are about 55 N at K 1  and 43 N at K 2 . \u22b3\n\n[Figure]\n\nFig. 6.26\n\n[Figure]\n\nFigure 6.26 shows the rod AB, the positions of the knife edges K1 and K2 , the centre of gravity of the rod at G and the suspended load at P. Note the weight of the rod W acts at its centre of gravity G. The rod is uniform in cross section and homogeneous; hence G is at the centre of the rod; AB = 70 cm. AG = 35 cm, AP\n\n[Figure]\n\nExample 6.9  A 3m long ladder weighing 20 kg leans on a frictionless wall. Its feet rest on the floor 1 m from the wall as shown in Fig.6.27. Find the reaction forces of the wall and the floor. Example 6.8    A metal bar 70 cm long and 4.00 kg in mass supported on two knife- edges placed 10 cm from each end. A 6.00 kg load is suspended at 30 cm from one end. Find the reactions at the knife-edges. (Assume the bar to be of uniform cross section and homogeneous.)\n\nu\n\nu\n\nExample 6.9   A 3m long ladder weighing 20 kg leans on a frictionless wall. Its feet rest on the floor 1 m from the wall as shown in Fig.6.27. Find the reaction forces of the wall and the floor. Answer\n\nAnswer\n\nFigure 6.26 shows the rod AB, the positions of the knife edges K 1  and K 2  , the centre of gravity of the rod at G and the suspended load at P. Note the weight of the rod W acts at its centre of gravity G. The rod is uniform in cross section and homogeneous; hence G is at the centre of the rod; AB = 70 cm. AG = 35 cm, AP\n\n[Figure]\n\nFig. 6.27\n\nThe ladder AB is 3 m long, its foot A is at distance AC = 1 m from the wall. From\n\nfrom the axis, the linear velocity is  i i r \u03c5 \u03c9 = . The kinetic energy of motion of this particle is\n\nPythagoras theorem, BC =  2   2   m. The forces on the ladder are its weight W acting at its centre of gravity D, reaction forces  F 1  and  F 2  of the wall and the floor respectively. Force  F 1  is perpendicular to the wall, since the wall is frictionless. Force  F 2   is resolved into two components, the normal reaction  N  and the force of friction  F. Note that  F  prevents the ladder from sliding away from the wall and is therefore directed toward the wall. For translational equilibrium, taking the forces in the vertical direction, N  \u2013  W  = 0 (i) Taking the forces in the horizontal direction, F \u2013 F 1  = 0 (ii) For rotational equilibrium, taking the moments of the forces about A,\n\n2 2 2 1 1 2 2 i i i i   i k m m r \u03c5 \u03c9 = =\n\nwhere  m i   is the mass of the particle. The total kinetic energy  K  of the body is then given by the sum of the kinetic energies of individual particles,\n\n= = = = \u2211 \u2211\n\ni i   i i i K k m r   \u03c9\n\nHere  n  is the number of particles in the body. Note  \u03c9   is the same for all particles. Hence, taking \u03c9  out of the sum,\n\n= = \u2211\n\ni   i i K m r \u03c9\n\nWe define a new parameter characterising the rigid body, called the moment of inertia  I   , given by\n\n[Figure]\n\nWe have already mentioned that we are developing the study of rotational motion parallel to the study of translational motion with which we are familiar. We have yet to answer one major question in this connection. What is the analogue of mass in rotational motion? We shall attempt to answer this question in the present section.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.8",
+      "section_title": "6.8   EQUILIBRIUM OF A RIGID BODY",
+      "subsection_id": "6.8.2",
+      "subsection_title": "6.8.2  Centre of gravity",
+      "type": "subsection",
+      "chunk_index": 2,
+      "image_paths": [],
+      "char_count": 296
+    },
+    "page_content": "To keep the discussion simple, we shall consider rotation about a fixed axis only. Let us try to get an expression for the kinetic energy of a rotating body. We know that for a body rotating about a fixed axis, each particle of the body moves in a circle with linear velocity given by Eq. (6.19).",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.8",
+      "section_title": "6.8   EQUILIBRIUM OF A RIGID BODY",
+      "subsection_id": "6.8.2",
+      "subsection_title": "6.8.2  Centre of gravity",
+      "type": "subsection",
+      "chunk_index": 3,
+      "image_paths": [],
+      "char_count": 462
+    },
+    "page_content": "(Refer to Fig. 6.16). For a particle at a distance\n\n1 2   2  F   \u2212 (1/2)  W  = 0 (iii)\n\nNow W  = 20 g = 20 \u00d7 9.8 N = 196.0 N From (i) N  = 196.0 N\n\n= =  \u2211 (6.34)\n\ni   i i I m r\n\nWith this definition,\n\nFrom (iii) 1 4   2 196.0/4   2 34.6 N F W = = =\n\n2 1 2 K I \u03c9 = (6.35)\n\nFrom (ii) 1 34.6 N F F = =\n\nNote that the parameter  I  is independent of the magnitude of the angular velocity. It is a characteristic of the rigid body and the axis about which it rotates.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.8",
+      "section_title": "6.8   EQUILIBRIUM OF A RIGID BODY",
+      "subsection_id": "6.8.2",
+      "subsection_title": "6.8.2  Centre of gravity",
+      "type": "subsection",
+      "chunk_index": 4,
+      "image_paths": [],
+      "char_count": 292
+    },
+    "page_content": "Compare Eq. (6.35) for the kinetic energy of a rotating body with the expression for the kinetic energy of a body in linear (translational) motion,\n\n2 2 2 199.0 F F N = + = N\n\nThe force  F 2  makes an angle  \u03b1  with the horizontal,\n\n1 tan 4   2   , tan (4   2) 80 N   F \u03b1 \u03b1 \u2212 = = = \u2248 \u0001      \u22b3",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.9",
+      "section_title": "6.9   MOMENT OF INERTIA",
+      "type": "section",
+      "chunk_index": 0,
+      "image_paths": [],
+      "char_count": 668
+    },
+    "page_content": "Section 6.9: 6.9   MOMENT OF INERTIA\n\nWe have already mentioned that we are developing the study of rotational motion parallel to the study of translational motion with which we are familiar. We have yet to answer one major question in this connection. What is the analogue of mass in rotational motion? We shall attempt to answer this question in the present section. To keep the discussion simple, we shall consider rotation about a fixed axis only. Let us try to get an expression for  the  kinetic energy of a rotating body . We know that for a body rotating about a fixed axis, each particle of the body moves in a circle with linear velocity given by Eq. (6.19).",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.9",
+      "section_title": "6.9   MOMENT OF INERTIA",
+      "type": "section",
+      "chunk_index": 1,
+      "image_paths": [
+        "data/processed/images/fig_6_28.png"
+      ],
+      "char_count": 3811
+    },
+    "page_content": "(Refer to Fig. 6.16). For a particle at a distance\n\n2 1 2 K m  \u03c5 =\n\nHere,  m  is the mass of the body and  v  is its velocity. We have already noted the analogy between angular velocity  \u03c9  (in respect of rotational motion about a fixed axis) and linear velocity  v  (in respect of linear motion). It is then evident that the parameter, moment of inertia I , is the desired rotational analogue of mass in linear motion. In rotation (about a fixed axis), the moment of inertia plays a similar role as mass does in linear motion. We now apply the definition Eq. (6.34), to calculate the moment of inertia in two simple cases. n n\n\n1 ( ) 2\n\n2 2\n\n1 1\n\nn\n\n1 ( ) 2\n\n2 2\n\n1\n\nn\n\n2\n\n1\n\nSYSTEMS OF PARTICLES AND ROTATIONAL MOTION 115\n\n(a)   Consider a thin ring of radius  R  and mass M , rotating in its own plane around its centre with angular velocity  \u03c9 . Each mass element of the ring is at a distance R from the axis, and moves with a speed  R \u03c9 . The kinetic energy is therefore,\n\nchange in its rotational motion, it can be regarded as a measure of rotational inertia of the body; it is a measure of the way in which different parts of the body are distributed at different distances from the axis. Unlike the mass of a body, the moment of inertia is not a fixed quantity but depends on distribution of mass about the axis of rotation, and the orientation and position of the axis of rotation with respect to the body as a whole. As a measure of the way in which the mass of a rotating rigid body is distributed with respect to the axis of rotation, we can define a new parameter, the  radius of gyration . It is related to the moment of inertia and the total mass of the body. Notice from the Table 6.1 that in all cases, we can write I  = Mk 2 , where  k  has the dimension of length. For a rod, about the perpendicular axis at its midpoint,\n\n2 2 2 1 1 2 2 K M MR \u03c5 \u03c9 = =\n\nComparing with Eq. (6.35) we get  I = MR   2\n\nfor the ring. [Figure]\n\nFig. 6.28 A light rod of length l with a pair of masses rotating about an axis through the centre of mass of the system and perpendicular to the rod. The total mass of the system is M. [Figure]\n\n(b) Next, take a rigid rod of negligible mass of length of length l with a pair of small masses, rotating about an axis through the centre of mass perpendicular to the rod (Fig. 6.28). Each mass M/2 is at a distance l/2 from the axis. The moment of inertia of the masses is therefore given by (M/2) (l/2)2 + (M/2)(l/2)2\n\ni.e. 2 2   12, k L =   = 12 k L . Similarly,  k  =  R /2 for the circular disc about its diameter. The length  k  is a geometric property of the body and axis of rotation. It is called the  radius of gyration . The radius of gyration of a body about an axis  may be defined as the distance from the axis of a mass point whose mass is equal to the mass of the whole body and whose moment of inertia is equal to the moment of inertia of the body about the axis. Thus, the moment of inertia of a rigid body depends on the mass of the body, its shape and size; distribution of mass about the axis of rotation, and the position and orientation of the axis of rotation. From the definition, Eq. (6.34), we can infer that the dimensions of moments of inertia are ML 2  and its SI units are kg m 2 . The property of this extremely important quantity  I,  as a measure of rotational inertia of the body, has been put to a great practical use. The machines, such as steam engine and the automobile engine, etc., that produce rotational motion have a disc with a large moment of inertia, called a  flywheel . Because of its large moment of inertia, the flywheel resists the sudden increase or decrease of the speed of the vehicle. It allows a gradual change in the speed and prevents jerky motions, thereby ensuring a smooth ride for the passengers on the vehicle.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.9",
+      "section_title": "6.9   MOMENT OF INERTIA",
+      "type": "section",
+      "chunk_index": 2,
+      "image_paths": [],
+      "char_count": 1662
+    },
+    "page_content": "Fig. 6.28   A light rod of length l with a pair of masses rotating about an axis through the centre of mass of the system and perpendicular to the rod. The total mass of the system is M. (b)   Next, take a rigid rod of negligible mass of length of length  l  with a pair of small masses, rotating about an axis through the centre of mass perpendicular to the rod (Fig. 6.28). Each mass  M /2 is at a distance  l /2 from the axis. The moment of inertia of the masses is therefore given by ( M /2) ( l /2) 2  + ( M /2)( l /2) 2\n\nThus, for the pair of masses, rotating about the axis through the centre of mass perpendicular to the rod I  =  Ml   2  / 4 Table 6.1 simply gives the moment of inertia of various familiar regular shaped bodies about specific axes. (The derivations of these expressions are beyond the scope of this textbook and you will study them in higher classes.) As the mass of a body resists a change in its state of linear motion, it is a measure of its inertia in linear motion. Similarly, as the moment of inertia about a given axis of rotation resists a\n\nTable 6.1  Moments of inertia of some regular shaped bodies about specific axes\n\nZ Body Axis Figure I\n\n(1) Thin circular Perpendicular to M R   2\n\nring, radius   R plane, at centre\n\n(2) Thin circular Diameter M R 2 /2 ring, radius   R\n\n(3) Thin rod, Perpendicular to M L 2 /12 length   L rod, at mid point\n\n(4) Circular disc, Perpendicular to M R 2 /2 radius  R disc at centre\n\n(5) Circular disc, Diameter M R 2 /4 radius  R\n\n(6) Hollow cylinder, Axis of cylinder M R 2\n\nradius  R\n\n(7) Solid cylinder, Axis of cylinder M R 2 /2 radius  R\n\n(8) Solid sphere, Diameter 2 M R 2 /5 radius  R",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.10",
+      "section_title": "6.10   KINEMATICS OF ROTATIONAL MOTION ABOUT A FIXED AXIS",
+      "type": "section",
+      "chunk_index": 0,
+      "image_paths": [
+        "data/processed/images/fig_6_29.png"
+      ],
+      "char_count": 2386
+    },
+    "page_content": "Section 6.10: 6.10   KINEMATICS OF ROTATIONAL MOTION ABOUT A FIXED AXIS\n\ntranslation. We wish to take this analogy further. In doing so we shall restrict the discussion only to rotation about fixed axis. This case of motion involves only one degree of freedom, i.e., needs only one independent variable to describe the motion. This in translation corresponds to linear\n\nWe have already indicated the analogy between rotational motion and translational motion. For example, the angular velocity  \u03c9  plays the same role in rotation as the linear velocity  v  in\n\nSYSTEMS OF PARTICLES AND ROTATIONAL MOTION 117\n\nmotion. This section is limited only to kinematics. We shall turn to dynamics in later sections. We recall that for specifying the angular displacement of the rotating body we take any particle like P (Fig.6.29) of the body. Its angular displacement  \u03b8  in the plane it moves is the angular displacement of the whole body;  \u03b8  is measured from a fixed direction in the plane of motion of P, which we take to be the  x \u2032 -axis, chosen parallel to the  x -axis. Note, as shown, the axis of rotation is the  z  \u2013 axis and the plane of the motion of the particle is the  x  -  y  plane. Fig. 6.29 also shows  \u03b8 0 , the angular displacement at  t  = 0. We also recall that the angular velocity is the time rate of change of angular displacement, \u03c9  = d \u03b8 /d t . Note since the axis of rotation is fixed, there is no need to treat angular velocity as a vector. Further, the angular acceleration,  \u03b1  = d \u03c9 /d t . The kinematical quantities in rotational motion, angular displacement ( \u03b8 ), angular velocity ( \u03c9 ) and angular acceleration ( \u03b1 ) respectively are analogous to kinematic quantities in linear motion, displacement ( x ), velocity ( v ) and acceleration ( a ). We know the kinematical equations of linear motion with uniform (i.e. constant) acceleration: v  =  v 0  +  at (a)\n\n[Figure]\n\nFig.6.29 Specifying the angular position of a rigid body. u\n\nExample 6.10  Obtain Eq. (6.36) from first principles. Answer      The angular acceleration is uniform, hence\n\nd constant t \u03c9 \u03b1 = = (i)\n\nd\n\nIntegrating this equation,\n\n\u03c9 \u03b1 = + \u222b d t c\n\n2 0 0 1 2 x x t at \u03c5 = + + (b)\n\n(as  is constant) t c \u03b1 \u03b1 = + At  t = 0 ,   \u03c9  =  \u03c9 0  (given) From (i) we get at  t = 0,  \u03c9  =  c  =  \u03c9 0 Thus,  \u03c9  =  \u03b1 t  +   \u03c9 0   as required. With the definition of  \u03c9  = d \u03b8 /d t  we may integrate Eq.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.10",
+      "section_title": "6.10   KINEMATICS OF ROTATIONAL MOTION ABOUT A FIXED AXIS",
+      "type": "section",
+      "chunk_index": 1,
+      "image_paths": [],
+      "char_count": 1076
+    },
+    "page_content": "(6.36) to get Eq. (6.37). This derivation and the derivation of Eq. (6.38) is left as an exercise. 2 2 0 2 ax \u03c5 \u03c5 = + (c)\n\nwhere  x 0  = initial displacement and  v 0 = initial velocity. The word \u2018initial\u2019 refers to values of the quantities at  t  = 0 The corresponding kinematic equations for rotational motion with uniform angular acceleration are:\n\nExample 6.11   The angular speed of a motor wheel is increased from 1200 rpm to 3120 rpm in 16 seconds. (i) What is its angular acceleration, assuming the acceleration to be uniform? (ii) How many revolutions does the engine make during this time? u\n\n0 t = + \u03c9 \u03c9 \u03b1 (6.36)\n\n2 0 0 1 2 t t = + + \u03b8 \u03b8 \u03c9 \u03b1 (6.37)\n\nand 2 2 0 0 2   (   \u2013 ) = + \u03c9 \u03c9 \u03b1   \u03b8 \u03b8 (6.38)\n\nAnswer (i) We shall use  \u03c9  =  \u03c9 0  +   \u03b1 t\n\nwhere  \u03b8 0 = initial angular displacement of the rotating body, and  \u03c9 0  = initial angular velocity of the body. \u03c9 0  =  initial angular speed in rad/s\n\n=  2 \u03c0   \u00d7  angular speed in rev/s\n\nIt is, however, necessary that these correspondences are established on sound dynamical considerations. This is what we now turn to.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.10",
+      "section_title": "6.10   KINEMATICS OF ROTATIONAL MOTION ABOUT A FIXED AXIS",
+      "type": "section",
+      "chunk_index": 2,
+      "image_paths": [
+        "data/processed/images/fig_6_30.png"
+      ],
+      "char_count": 2019
+    },
+    "page_content": "Before we begin, we note  a  simplification that arises in the case of rotational motion about a fixed axis . Since the axis is fixed, only those components of torques, which are along the direction of the fixed axis need to be considered in our discussion. Only these components can cause the body to rotate about the axis. A component of the torque perpendicular to the axis of rotation will tend to turn the axis from its position. We specifically assume that there will arise necessary forces of constraint to cancel the effect of the perpendicular components of the (external) torques, so that the fixed position of the axis will be maintained. The perpendicular components of the torques, therefore need not be taken into account. This means that for our calculation of torques on a rigid body: (1)   We need to consider only those forces that lie in planes perpendicular to the axis. Forces which are parallel to the axis will give torques perpendicular to the axis and need not be taken into account. (2)   We need to consider only those components of the position vectors which are perpendicular to the axis. Components of position vectors along the axis will result in torques perpendicular to the axis and need not be taken into account. 60 s/min \u03c0   \u00d7\n\n2 angular speed in rev/min\n\n=\n\n2 1200 rad/s 60 \u03c0   \u00d7\n\n=\n\n= 40 \u03c0   rad/s\n\nSimilarly  \u03c9  = final angular speed in rad/s\n\n2 3120 rad/s 60 \u03c0   \u00d7\n\n=\n\n= 2 \u03c0   \u00d7  52 rad/s = 104  \u03c0  rad/s\n\n\u2234 Angular acceleration\n\n0 t \u03c9 \u03c9 \u03b1 \u2212 = = 4  \u03c0   rad/s 2\n\nThe angular acceleration of the engine = 4 \u03c0  rad/s 2\n\n(ii) The angular displacement in time  t  is given by\n\n2 0 1 2 t t \u03b8 \u03c9 \u03b1 = +\n\n2 1 (40 16 4 16   ) 2 \u03c0 \u03c0 = \u00d7 + \u00d7 \u00d7  rad\n\n(640 512   ) \u03c0 \u03c0 = +  rad = 1152 \u03c0  rad\n\n\u03c0 \u03c0 =       \u22b3\n\n1152 576 2\n\nWork done by a torque\n\nNumber of revolutions =\n\n[Figure]\n\nFig. 6.30 Work done by a force F1 acting on a particle of a body rotating about a fixed axis; the particle describes a circular path with centre C on the axis;  arc P1P\u20321(ds1) gives the displacement of the particle.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.11",
+      "section_title": "6.11   DYNAMICS OF ROTATIONAL MOTION ABOUT A FIXED AXIS",
+      "type": "section",
+      "chunk_index": 0,
+      "image_paths": [],
+      "char_count": 4005
+    },
+    "page_content": "Section 6.11: 6.11   DYNAMICS OF ROTATIONAL MOTION ABOUT A FIXED AXIS\n\nTable 6.2 lists quantities associated with linear motion and their analogues in rotational motion. We have already compared kinematics of the two motions. Also, we know that in rotational motion moment of inertia and torque play the same role as mass and force respectively in linear motion. Given this we should be able to guess what the other analogues indicated in the table are. For example, we know that in linear motion, work done is given by  F   dx , in rotational motion about a fixed axis it should be  d \u03c4   \u03b8   , since we already\n\nFig. 6.30   Work done by a force  F 1   acting on a particle of a body rotating about a fixed axis; the particle describes a circular path with centre C on the axis;  arc  P 1 P \u2032 1 ( d s 1 ) gives the displacement of the particle. know the correspondence  d d x \u03b8 \u2192  and  F \u03c4 \u2192 . SYSTEMS OF PARTICLES AND ROTATIONAL MOTION 119\n\nTable 6.2   Comparison of Translational and Rotational Motion\n\nLinear Motion Rotational Motion about a Fixed Axis\n\nIf there are more than one forces acting on the body, the work done by all of them can be added to give the total work done on the body. Denoting the magnitudes of the torques due to the different forces as  \u03c4 1 ,  \u03c4 2 , \u2026  etc,\n\nFigure 6.30 shows a cross-section of a rigid body rotating about a fixed axis, which is taken as the  z -axis (perpendicular to the plane of the page; see Fig. 6.29). As said above we need to consider only those forces which lie in planes perpendicular to the axis. Let  F 1  be one such typical force acting as shown on a particle of the body at point P 1  with its line of action in a plane perpendicular to the axis. For convenience we call  this to be the  x \u2032 \u2013y \u2032   plane (coincident with the plane of the page). The particle at P 1 describes a circular path of radius  r 1  with centre C on the axis; CP 1  = r 1 . In time  \u2206 t , the point moves to the position P 1 \u2032 . The displacement of the particle  d s 1 , therefore, has magnitude d s 1  =  r 1 d \u03b8  and direction tangential at P 1  to the circular path as shown. Here d \u03b8  is the angular displacement of the particle, d \u03b8  =  1 1 P CP \u2220 \u2032  .The work done by the force on the particle is d W 1  =  F 1 . d s 1 =  F 1 d s 1   cos \u03c6 1 =  F 1 ( r 1  d \u03b8 )sin \u03b1 1 where  \u03c6 1  is the angle between  F 1  and the tangent at P 1,  and  \u03b1 1  is the angle between   F 1  and the radius vector  OP 1 ;  \u03c6 1  +  \u03b1 1  = 90 \u00b0 . 1 2 d ( ...)d W \u03c4 \u03c4 \u03b8 = + +\n\nRemember, the forces giving rise to the torques act on different particles, but the angular displacement d \u03b8   is the same for all particles. Since all the torques considered are parallel to the fixed axis, the magnitude  \u03c4  of the total torque is just the algebraic sum of the magnitudes of the torques, i.e.,  \u03c4   =  \u03c4 1  +   \u03c4 2  + ..... We, therefore, have\n\nd d W \u03c4   \u03b8 = (6.39)\n\nThis expression gives the work done by the total (external) torque  \u03c4  which acts on the body rotating about a fixed axis. Its similarity with the corresponding expression d W= F  d s for linear (translational) motion is obvious. Dividing both sides of Eq. (6.39) by d t  gives\n\nd d d d W P t t \u03b8 \u03c4 \u03c4\u03c9 = = =\n\nThe torque due to  F 1  about the origin is OP 1   \u00d7  F 1 . Now  OP 1  =  OC  +  OP 1 . [Refer to Fig. 6.17(b).] Since  OC  is along the axis, the torque resulting from it is excluded from our consideration. The effective torque due to  F 1  is \u03c4 1 =  CP  \u00d7  F 1 ; it is directed along the axis of rotation and has a magnitude  \u03c4 1 =  r 1 F 1  sin \u03b1  , Therefore, d W 1  =  \u03c4 1 d \u03b8\n\nor  P \u03c4\u03c9 = (6.40) This is the instantaneous power. Compare this expression for power in the case of rotational motion about a fixed axis with that of power in the case of linear motion, P = Fv In a perfectly rigid body there is no internal motion. The work done by external torques is\n\ntherefore, not dissipated and goes on to increase the kinetic energy of the body. The rate at which work is done on the body is given by Eq. (6.40).",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.11",
+      "section_title": "6.11   DYNAMICS OF ROTATIONAL MOTION ABOUT A FIXED AXIS",
+      "type": "section",
+      "chunk_index": 1,
+      "image_paths": [
+        "data/processed/images/fig_6_31.png"
+      ],
+      "char_count": 2149
+    },
+    "page_content": "This is to be equated to the rate at which kinetic energy increases. The rate of increase of kinetic energy is\n\nAnswer\n\n2 2 2 \uf8eb\n\n\uf8ed \uf8ec \uf8f6\n\nd d d d t I I t \u03c9 \u03c9 \u03c9 2\n\n\uf8f8 \uf8f7= ( )\n\nWe assume that the moment of inertia does not change with time. This means that the mass of the body does not change, the body remains rigid and also the axis does not change its position with respect to the body. Since  d /d   , t \u03b1 \u03c9 =  we get\n\n2 \uf8eb\n\n\uf8ed \uf8ec \uf8f6\n\nd d t I I \u03c9 \u03c9 \u03b1\n\n2\n\n\uf8f8 \uf8f7=\n\n(a) We use I  \u03b1  =  \u03c4 the torque \u03c4  = F R = 25  \u00d7  0.20 Nm (as  R  = 0.20m)                         = 5.0 Nm I  = Moment of inertia of flywheel about its\n\nEquating rates of work done and of increase in kinetic energy,\n\nI \u03c4\u03c9 \u03c9 \u03b1 =\n\nI \u03c4 \u03b1 = (6.41) Eq. (6.41) is similar to Newton\u2019s second law for linear motion expressed symbolically as F = ma Just as force produces acceleration, torque produces angular acceleration in a body. The angular acceleration is directly proportional to the applied torque and is inversely proportional to the moment of inertia of the body. In this respect, Eq.(6.41) can be called Newton\u2019s second law for rotational motion about a fixed axis. axis\n\n2 20.0 (0.2) 2 \u00d7  = 0.4 kg m 2\n\n=\n\n\u03b1  = angular acceleration    = 5.0 N m/0.4 kg m 2  = 12.5 s \u20132\n\n(b)   Work done by the pull unwinding 2m of the cord = 25 N  \u00d7  2m = 50 J (c)   Let  \u03c9  be the final angular velocity. The\n\n[Figure]\n\nExample 6.12  A cord of negligible mass is wound round the rim of a fly wheel of mass 20 kg and radius 20 cm. A steady pull of 25 N is applied on the cord as shown in Fig. 6.31. The flywheel is mounted on a horizontal axle with frictionless bearings. u\n\nExample 6.12   A cord of negligible mass is wound round the rim of a fly wheel of mass 20 kg and radius 20 cm. A steady pull of 25 N is applied on the cord as shown in Fig. 6.31. The flywheel is mounted on a horizontal axle with frictionless bearings. kinetic energy gained =\n\nsince the wheel starts from rest. Now,\n\n2 2 0 0 2 , 0 \u03c9 \u03c9 \u03b1\u03b8 \u03c9 = + =\n\nThe angular displacement  \u03b8  = length of unwound string / radius of wheel = 2m/0.2 m = 10 rad\n\n(a)   Compute the angular acceleration of the wheel. \u03c9 2 2 2 12   5 10   0 250 = \u00d7 \u00d7 = .",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.11",
+      "section_title": "6.11   DYNAMICS OF ROTATIONAL MOTION ABOUT A FIXED AXIS",
+      "type": "section",
+      "chunk_index": 2,
+      "image_paths": [],
+      "char_count": 382
+    },
+    "page_content": ". ) (rad/s\n\n(b)   Find the work done by the pull, when 2m of the cord is unwound. \u2234\n\n(c)   Find also the kinetic energy of the wheel at this point. Assume that the wheel starts from rest. (d)   The answers are the same, i.e. the kinetic energy gained by the wheel = work   done by the force. There is no loss of energy due to friction. \u22b3\n\n(d)   Compare answers to parts (b) and (c).",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.11",
+      "section_title": "6.11   DYNAMICS OF ROTATIONAL MOTION ABOUT A FIXED AXIS",
+      "type": "section",
+      "chunk_index": 3,
+      "image_paths": [
+        "data/processed/images/fig_6_31.png"
+      ],
+      "char_count": 87
+    },
+    "page_content": "[Figure]\n\nFig. 6.31\n\n2\n\n2 1 2   I \u03c9   ,\n\nSYSTEMS OF PARTICLES AND ROTATIONAL MOTION 121",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.12",
+      "section_title": "6.12   ANGULAR MOMENTUM IN CASE OF ROTATION ABOUT A FIXED AXIS",
+      "type": "section",
+      "chunk_index": 0,
+      "image_paths": [
+        "data/processed/images/fig_6_17.png"
+      ],
+      "char_count": 1702
+    },
+    "page_content": "Section 6.12: 6.12   ANGULAR MOMENTUM IN CASE OF ROTATION ABOUT A FIXED AXIS\n\nFor computing the total angular momentum of the whole rigid body, we add up the contribution of each particle of the body. Thus\n\nWe have studied in section 6.7, the angular momentum of a system of particles. We already know from there that the time rate of total angular momentum of a system of particles about a point is equal to the total external torque on the system taken about the same point. When the total external torque is zero, the total angular momentum of the system is conserved. We now wish to study the angular momentum in the special case of rotation about a fixed axis. The general expression for the total angular momentum of the system of  n  particles is\n\nWe denote by  \u22a5 L    and  z L    the components of\n\nL    respectively perpendicular to the  z -axis and along the  z -axis;\n\nL OC v \u22a5 = \u00d7 \u2211 i i i m (6.42a)\n\nwhere  m i   and  v i  are respectively the mass and the velocity of the  i th  particle and C i  is the centre of the circle described by the particle;\n\n[Figure]\n\nWe first consider the angular momentum of a typical particle of the rotating rigid body. We then sum up the contributions of individual particles to get L of the whole body. For a typical particle l = r \u00d7 p. As seen in the last section r = OP = OC + CP [Fig. 6.17(b)]. With p = m v ,\n\nand\n\nN\n\n= \u2211 i i i\n\nL r p = \u00d7\n\n1 (6.25b)\n\nor \u02c6 \u03c9 = L k z I (6.42b)\n\nWe first consider the angular momentum of a typical particle of the rotating rigid body. We then sum up the contributions of individual particles to get  L  of the whole body. For a typical particle  l  =  r  \u00d7  p . As seen in the last section  r  =  OP  =  OC  +  CP  [Fig.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.12",
+      "section_title": "6.12   ANGULAR MOMENTUM IN CASE OF ROTATION ABOUT A FIXED AXIS",
+      "type": "section",
+      "chunk_index": 1,
+      "image_paths": [],
+      "char_count": 1738
+    },
+    "page_content": "6.17(b)]. With p  = m  v  ,\n\nThe last step follows since the perpendicular distance of the  i th  particle from the axis is  r i ; and by definition the moment of inertia of the body\n\nabout the axis of rotation is  I m   r i   i = \u2211 2   . Note z \u22a5 = + L L L (6.42c) The rigid bodies which we have mainly considered in this chapter are symmetric about the axis of rotation, i.e. the axis of rotation is one of their symmetry axes. For such bodies, for a given  OC i , for every particle which has a velocity  v i  , there is another particle of velocity \u2013 v i   located diametrically opposite on the circle with centre C i  described by the particle. Together\n\n( ) ( ) = \u00d7 + \u00d7 OC v CP v m m l The magnitude of the linear velocity  v  of the particle at P is given by  v  =  \u03c9 r \u22a5  where  r \u22a5  is the length of CP or the perpendicular distance of P from the axis of rotation. Further,  v  is tangential at P to the circle which the particle describes. Using the right-hand rule one can check that CP   \u00d7   v  is parallel to the fixed axis. The unit vector along the fixed axis (chosen as the  z -axis) is  \u02c6 k  . Hence\n\nsuch pairs will contribute zero to  \u22a5 L    and as a\n\nresult for symmetric bodies  \u22a5 L    is zero, and hence\n\n( )   \u02c6 \u22a5 \u00d7 = CP v k m r mv\n\n\u02c6 \u03c9 = = L L k z I (6.42d)\n\n=  2 \u02c6   \u03c9 \u22a5 k mr (since  \u03c5  =  \u03c9 r \u22a5  )\n\nSimilarly, we can check that  OC  \u00d7  v  is perpendicular to the fixed axis. Let us denote the part of   l  along the fixed axis (i.e. the  z -axis) by  l z , then\n\nFor bodies, which are not symmetric about the axis of rotation,  L  is not equal to  L z   and hence L  does not lie along the axis of rotation. Referring to Table 6.1, can you tell in which cases  L  =  L z  will not apply? Let us differentiate Eq.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.12",
+      "section_title": "6.12   ANGULAR MOMENTUM IN CASE OF ROTATION ABOUT A FIXED AXIS",
+      "type": "section",
+      "chunk_index": 2,
+      "image_paths": [],
+      "char_count": 807
+    },
+    "page_content": "(6.42b). Since  \u02c6 k  is a fixed (constant) vector, we get\n\nz   = \u00d7 CP v m l =  2 \u02c6 \u03c9 \u22a5 k mr\n\nand  = + \u00d7 OC v z m l l We note that  l z  is parallel to the fixed axis, but  l  is not. In general, for a particle, the angular momentum  l  is not along the axis of rotation, i.e. for a particle,  l  and  \u03c9  are not necessarily parallel. Compare this with the corresponding fact in translation. For a particle,  p  and  v  are always parallel to each other. d d d d z t t   I L k ( )  = ( ) \uf8eb \uf8ed \uf8ec \uf8f6 \uf8f8 \uf8f7 \u03c9 \u02c6\n\nNow, Eq. (6.28b) states\n\nd\n\nd t   = L \u03c4\n\nAs we have seen in the last section, only those components of the external torques which are along the axis of rotation, need to be taken into account, when we discuss rotation about a\n\nWe have already derived this equation using the work - kinetic energy route.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.12",
+      "section_title": "6.12   ANGULAR MOMENTUM IN CASE OF ROTATION ABOUT A FIXED AXIS",
+      "subsection_id": "6.12.1",
+      "subsection_title": "6.12.1  Conservation of angular momentum",
+      "type": "subsection",
+      "chunk_index": 0,
+      "image_paths": [],
+      "char_count": 636
+    },
+    "page_content": "Section 6.12 -> 6.12.1  Conservation of angular momentum (6.12.1)\n\nfixed axis. This means we can take  \u02c6 \u03c4 = k \u03c4 . We are now in a position to revisit the principle of conservation of angular momentum in the context of rotation about a fixed axis. From Eq. (6.43c), if the external torque is zero, L z  =  I \u03c9  = constant (6.44) For symmetric bodies, from Eq. (6.42d),  L z may be replaced by  L . ( L  and  L z    are respectively the magnitudes of  L  and  L z .) This then is the required form, for fixed axis rotation, of Eq. (6.29a), which expresses the general law of conservation of angular momentum of a system of particles. Eq.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.12",
+      "section_title": "6.12   ANGULAR MOMENTUM IN CASE OF ROTATION ABOUT A FIXED AXIS",
+      "subsection_id": "6.12.1",
+      "subsection_title": "6.12.1  Conservation of angular momentum",
+      "type": "subsection",
+      "chunk_index": 1,
+      "image_paths": [
+        "data/processed/images/fig_6_32.png"
+      ],
+      "char_count": 1744
+    },
+    "page_content": "(6.44) applies to many situations that we come across in daily life. You may do this experiment with your friend. Sit on a swivel chair (a chair with a seat, free to rotate about a pivot) with your arms folded and feet not resting on, i.e., away from, the ground. Ask your friend to rotate the chair rapidly. While the chair is rotating with considerable angular speed stretch your arms horizontally. What happens? Your angular speed is reduced. If you bring back your arms closer to your body, the angular speed increases again. This is a situation where the principle of conservation of angular momentum is applicable. If friction in the rotational\n\nSince  z \u22a5 = + L L L     and the direction of  L z  (vector\n\n\u02c6 k  ) is fixed, it follows that for rotation about a fixed axis,\n\nd \u02c6 d \u03c4 = L k z t (6.43a)\n\nand  d 0 d t\n\n\u22a5 = L (6.43b)\n\nThus, for rotation about a fixed axis, the component of angular momentum perpendicular\n\nto the fixed axis is constant. As  \u02c6 \u03c9 = L k z I , we\n\nget from Eq. (6.43a),\n\n( ) d d I t \u03c9 \u03c4 = (6.43c)\n\nIf the moment of inertia  I  does not change with time,\n\n( ) d d d d I I I t t \u03c9 \u03c9 \u03b1 = =\n\nand we get from Eq. (6.43c),\n\nI \u03c4 \u03b1 = (6.41)\n\n[Figure]\n\nFig 6.32 (a) A demonstration of conservation of angular momentum. A girl sits  on a swivel chair and stretches her arms/ brings her arms closer to the body. [Figure]\n\nFig 6.32 (b) An acrobat employing the principle of conservation of angular momentum in her performance. SYSTEMS OF PARTICLES AND ROTATIONAL MOTION 123\n\nA circus acrobat and a diver take advantage of this principle. Also, skaters and classical, Indian or western, dancers performing a pirouette (a spinning about a tip\u2013top) on the toes of one foot display \u2018mastery\u2019 over this principle. Can you explain?",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.12",
+      "section_title": "6.12   ANGULAR MOMENTUM IN CASE OF ROTATION ABOUT A FIXED AXIS",
+      "subsection_id": "6.12.1",
+      "subsection_title": "6.12.1  Conservation of angular momentum",
+      "type": "subsection",
+      "chunk_index": 2,
+      "image_paths": [],
+      "char_count": 3395
+    },
+    "page_content": "mechanism is neglected, there is no external torque about the axis of rotation of the chair and hence  I \u03c9  is constant. Stretching the arms increases  I  about the axis of rotation, resulting in decreasing the angular speed  \u03c9 . Bringing the arms closer to the body has the opposite effect. SUMMARY\n\n1. Ideally, a rigid body is one for which the distances between different particles of the body do not change, even though there are forces on them. 2. A rigid body fixed at one point or along a line can have only rotational motion. A rigid body not fixed in some way can have either pure translational motion or a combination of translational and rotational motions. 3. In rotation about a fixed axis, every particle of the rigid body moves in a circle which lies in a plane perpendicular to the axis and has its centre on the axis. Every Point in the rotating rigid body has the same angular velocity at any instant of time. 4. In pure translation, every particle of the body moves with the same velocity at any instant of time. 5. Angular velocity is a vector. Its magnitude is  \u03c9  = d \u03b8 /dt  and it is directed along the axis of rotation. For rotation about a fixed axis, this vector  \u03c9  has a fixed direction. 6. The vector or cross product of two vector  a  and  b  is a vector written as  a \u00d7 b . The magnitude of this vector is  ab sin \u03b8   and its direction is given by the right handed screw or the right hand rule. 7. The linear velocity of a particle of a rigid body rotating about a fixed axis is given by v  =  \u03c9  \u00d7  r , where  r  is the position vector of the particle with respect to an origin along the fixed axis. The relation applies even to more general rotation of a rigid body with one point fixed. In that case  r  is the position vector of the particle with respect to the fixed point taken as the origin. 8. The centre of mass of a system of  n  particles is defined as the point whose position vector is\n\nR r =   \u2211 m\n\ni i\n\nM\n\n9. Velocity of the centre of mass of a system of particles is given by  V  =  P / M , where  P  is the linear momentum of the system. The centre of mass moves as if all the mass of the system is concentrated at this point and all the external forces act at it. If the total external force on the system is zero, then the total linear momentum of the system is constant. 10. The angular momentum of a system of  n  particles about the origin is\n\nn\n\n= \u2211 i i\n\n= \u00d7\n\nL r p\n\ni 1\n\nThe torque or moment of force on a system of  n  particles about the origin is\n\n= \u00d7 \u2211 r F i i 1 \u03c4\n\nThe force   F i   acting on the  i th  particle includes the external as well as internal forces. Assuming Newton\u2019s third law of motion and that forces between any two particles act along the line joining the particles, we can show  \u03c4 int  =  0  and\n\nd dt ext L   =   \u03c4\n\n11. A rigid body is in mechanical equilibrium if\n\n(1) it is in translational equilibrium, i.e., the total external force on it is zero :  F 0 i   = \u2211 ,\n\nand (2) it is in rotational equilibrium, i.e. the total external torque on it is zero :\n\n\u03c4 i i i = \u00d7 = \u2211 \u2211 r F 0  . 12. The centre of gravity of an extended body is that point where the total gravitational torque on the body is zero. 13. The moment of intertia of a rigid body about an axis is defined by the formula   I m r i   i = \u2211 2\n\nwhere  r i  is the perpendicular distance of the  i th point of the body from the axis. The\n\n2 1 2 K I \u03c9 = .",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.12",
+      "section_title": "6.12   ANGULAR MOMENTUM IN CASE OF ROTATION ABOUT A FIXED AXIS",
+      "subsection_id": "6.12.1",
+      "subsection_title": "6.12.1  Conservation of angular momentum",
+      "type": "subsection",
+      "chunk_index": 3,
+      "image_paths": [],
+      "char_count": 1223
+    },
+    "page_content": "kinetic energy of rotation is\n\nPOINTS TO PONDER\n\n1. To determine the motion of the centre of mass of a system no knowledge of internal forces of the system is required. For this purpose we need to know only the external forces on the body. 2. Separating the motion of a system of particles as the motion of the centre of mass, (i.e., the translational motion of the system) and motion about (i.e. relative to) the centre of mass of the system is a useful technique in dynamics of a system of particles. One example of this technique is separating the kinetic energy of a system of particles  K  as the kinetic energy of the system about its centre of mass  K \u2032  and the kinetic energy of the centre of mass  MV 2 /2,        K  =  K \u2032  + MV 2 /2 3. Newton\u2019s Second Law for finite sized bodies (or systems of particles) is based in  Newton\u2019s Second Law and also Newton\u2019s Third Law for particles. 4. To establish that the time rate of change of the total angular momentum of a system of particles is the total external torque in the system, we need not only Newton\u2019s second law for particles, but also Newton\u2019s third law with the provision that the forces between any two particles act along the line joining the particles. 5.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.12",
+      "section_title": "6.12   ANGULAR MOMENTUM IN CASE OF ROTATION ABOUT A FIXED AXIS",
+      "subsection_id": "6.12.1",
+      "subsection_title": "6.12.1  Conservation of angular momentum",
+      "type": "subsection",
+      "chunk_index": 4,
+      "image_paths": [],
+      "char_count": 889
+    },
+    "page_content": "The vanishing of the total external force and the vanishing of the total external torque are independent conditions. We can have one without the other. In a couple, total external force is zero, but total torque is non-zero. 6. The total torque on a  system is independent of the origin if the total external force is zero. 7. The centre of gravity of a body coincides with its centre of mass only if the gravitational field does not vary from one part of the body to the other. SYSTEMS OF PARTICLES AND ROTATIONAL MOTION 125\n\n8. The angular momentum  L  and the angular velocity  \u03c9  are not necessarily parallel vectors. However, for the simpler situations discussed in this chapter when rotation is about a fixed axis which is an axis of symmetry of the rigid body, the relation  L  = I \u03c9  holds good, where  I  is the moment of the inertia of the body about the rotation axis. EXERCISES",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.5",
+      "section_title": "6.5 Show that  a . ( b   \u00d7   c ) is equal in magnitude to the volume of the parallelepiped formed on the three vectors ,  a ,  b  and  c . 6.6 Find the components along the  x, y, z  axes of the angular momentum  l  of a particle, whose position vector is  r  with components  x ,  y ,  z  and momentum is  p  with components  p x ,  p y  and  p z . Show that if the particle moves only in the  x - y  plane the angular momentum has only a  z -component. 6.7 Two particles, each of mass  m  and speed  v , travel in opposite directions along parallel lines separated by a distance  d . Show that the angular momentum vector of the two particle system is the same whatever be the point about which the angular momentum is taken. 6.8 A non-uniform bar of weight  W  is suspended at rest by two strings of negligible weight as shown in Fig.6.33. The angles made by the strings with the vertical are 36.9 \u00b0  and 53.1 \u00b0  respectively. The bar is 2 m long. Calculate the distance  d  of the centre of gravity of the bar from its left end.",
+      "type": "section",
+      "chunk_index": 0,
+      "image_paths": [
+        "data/processed/images/fig_6_33.png"
+      ],
+      "char_count": 1060
+    },
+    "page_content": "Section 6.5: 6.5 Show that  a . ( b   \u00d7   c ) is equal in magnitude to the volume of the parallelepiped formed on the three vectors ,  a ,  b  and  c . 6.6 Find the components along the  x, y, z  axes of the angular momentum  l  of a particle, whose position vector is  r  with components  x ,  y ,  z  and momentum is  p  with components  p x ,  p y  and  p z . Show that if the particle moves only in the  x - y  plane the angular momentum has only a  z -component. 6.7 Two particles, each of mass  m  and speed  v , travel in opposite directions along parallel lines separated by a distance  d . Show that the angular momentum vector of the two particle system is the same whatever be the point about which the angular momentum is taken. 6.8 A non-uniform bar of weight  W  is suspended at rest by two strings of negligible weight as shown in Fig.6.33. The angles made by the strings with the vertical are 36.9 \u00b0  and 53.1 \u00b0  respectively. The bar is 2 m long. Calculate the distance  d  of the centre of gravity of the bar from its left end. [Figure]\n\nFig.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.5",
+      "section_title": "6.5 Show that  a . ( b   \u00d7   c ) is equal in magnitude to the volume of the parallelepiped formed on the three vectors ,  a ,  b  and  c . 6.6 Find the components along the  x, y, z  axes of the angular momentum  l  of a particle, whose position vector is  r  with components  x ,  y ,  z  and momentum is  p  with components  p x ,  p y  and  p z . Show that if the particle moves only in the  x - y  plane the angular momentum has only a  z -component. 6.7 Two particles, each of mass  m  and speed  v , travel in opposite directions along parallel lines separated by a distance  d . Show that the angular momentum vector of the two particle system is the same whatever be the point about which the angular momentum is taken. 6.8 A non-uniform bar of weight  W  is suspended at rest by two strings of negligible weight as shown in Fig.6.33. The angles made by the strings with the vertical are 36.9 \u00b0  and 53.1 \u00b0  respectively. The bar is 2 m long. Calculate the distance  d  of the centre of gravity of the bar from its left end.",
+      "type": "section",
+      "chunk_index": 1,
+      "image_paths": [],
+      "char_count": 4
+    },
+    "page_content": "6.33",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.10",
+      "section_title": "6.10 Torques of equal magnitude are applied to a hollow cylinder and a solid sphere, both having the same mass and radius. The cylinder is free to rotate about its standard axis of symmetry, and the sphere is free to rotate about an axis passing through its centre. Which of the two will acquire a greater angular speed after a given time. 6.11 A solid cylinder of mass 20 kg rotates about its axis with angular speed 100 rad s -1 . The radius of the cylinder is 0.25 m. What is the kinetic energy associated with the rotation of the cylinder? What is the magnitude of angular momentum of the cylinder about its axis?",
+      "type": "section",
+      "chunk_index": 0,
+      "image_paths": [],
+      "char_count": 1381
+    },
+    "page_content": "Section 6.10: 6.10 Torques of equal magnitude are applied to a hollow cylinder and a solid sphere, both having the same mass and radius. The cylinder is free to rotate about its standard axis of symmetry, and the sphere is free to rotate about an axis passing through its centre. Which of the two will acquire a greater angular speed after a given time. 6.11 A solid cylinder of mass 20 kg rotates about its axis with angular speed 100 rad s -1 . The radius of the cylinder is 0.25 m. What is the kinetic energy associated with the rotation of the cylinder? What is the magnitude of angular momentum of the cylinder about its axis? 6.12 (a) A child stands at the centre of a turntable with his two arms outstretched. The turntable is set rotating with an angular speed of 40 rev/min. How much is the angular speed of the child if he folds his hands back and thereby reduces his moment of inertia to 2/5 times the initial value ? Assume that the turntable rotates without friction. (b) Show that the child\u2019s new kinetic energy of rotation is more than the initial kinetic energy of rotation. How do you account for this increase in kinetic energy? 6.13 A rope of negligible mass is wound round a hollow cylinder of mass 3 kg and radius 40 cm. What is the angular acceleration of the cylinder if the rope is pulled with a force of 30 N ? What is the linear acceleration of the rope ?",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.10",
+      "section_title": "6.10 Torques of equal magnitude are applied to a hollow cylinder and a solid sphere, both having the same mass and radius. The cylinder is free to rotate about its standard axis of symmetry, and the sphere is free to rotate about an axis passing through its centre. Which of the two will acquire a greater angular speed after a given time. 6.11 A solid cylinder of mass 20 kg rotates about its axis with angular speed 100 rad s -1 . The radius of the cylinder is 0.25 m. What is the kinetic energy associated with the rotation of the cylinder? What is the magnitude of angular momentum of the cylinder about its axis?",
+      "type": "section",
+      "chunk_index": 1,
+      "image_paths": [],
+      "char_count": 470
+    },
+    "page_content": "Assume that there is no slipping. 6.14 To maintain a rotor at a uniform angular speed of 200 rad s -1 , an engine needs to transmit a torque of 180 N m. What is the power required by the engine ? (Note: uniform angular velocity in the absence of friction implies zero torque. In practice, applied torque is needed to counter frictional torque). Assume that the engine is 100% efficient. 6.15 From a uniform disk of radius  R , a circular hole of radius  R /2 is cut out.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "section_id": "6.10",
+      "section_title": "6.10 Torques of equal magnitude are applied to a hollow cylinder and a solid sphere, both having the same mass and radius. The cylinder is free to rotate about its standard axis of symmetry, and the sphere is free to rotate about an axis passing through its centre. Which of the two will acquire a greater angular speed after a given time. 6.11 A solid cylinder of mass 20 kg rotates about its axis with angular speed 100 rad s -1 . The radius of the cylinder is 0.25 m. What is the kinetic energy associated with the rotation of the cylinder? What is the magnitude of angular momentum of the cylinder about its axis?",
+      "type": "section",
+      "chunk_index": 2,
+      "image_paths": [],
+      "char_count": 758
+    },
+    "page_content": "The centre of the hole is at  R /2 from the centre of the original disc. Locate the centre of gravity of the resulting flat body. 6.16 A metre stick is balanced on a knife edge at its centre. When two coins, each of mass 5 g are put one on top of the other at the 12.0 cm mark, the stick is found to be balanced at 45.0 cm. What is the mass of the metre stick? 6.17 The oxygen molecule has a mass of 5.30  \u00d7  10 -26  kg and a moment of inertia of 1.94  \u00d7 10 -46  kg m 2  about an axis through its centre perpendicular to the lines joining the two atoms. Suppose the mean speed of such a molecule in a gas is 500 m/s and that its kinetic energy of rotation is two thirds of its kinetic energy of translation. Find the average angular velocity of the molecule.",
+    "type": "Document"
+  }
+]

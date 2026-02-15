@@ -33,11 +33,11 @@ def evaluate_pipeline(config: Dict[str, Any]):
         start_t = time.time()
         
         query_vector = embeddings.embed_query(query)
-        hits = client.search(
+        hits = client.query_points(
             collection_name=collection_name,
-            query_vector=query_vector,
+            query=query_vector,
             limit=top_k
-        )
+        ).points
         
         latency = time.time() - start_t
         total_latency += latency
@@ -48,6 +48,8 @@ def evaluate_pipeline(config: Dict[str, Any]):
             results_count += 1
             
             logger.info(f"Query: '{query}' | Top Score: {hits[0].score:.4f} | Latency: {latency:.4f}s")
+            top_text = hits[0].payload.get('text', '')[:150].replace('\n', ' ')
+            logger.info(f"   Snippet: {top_text}...")
             
             # Log individual query metrics as artifacts? Or just summary metrics
             mlflow.log_metric(f"query_{results_count}_score", hits[0].score)

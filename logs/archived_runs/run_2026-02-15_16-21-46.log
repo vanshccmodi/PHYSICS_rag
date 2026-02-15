@@ -1,0 +1,7 @@
+2026-02-15 16:21:46,552 - PHYSICS - INFO - Initializing MLflow Pipeline...
+2026-02-15 16:21:50,826 - PHYSICS - INFO - Initialized DAGsHub for vanshccmodi/PHYSICS_rag
+2026-02-15 16:21:52,740 - PHYSICS - INFO - Started Parent Run ID: 1a6b6dfe818b41f0aa30cfad7e3e055a
+2026-02-15 16:21:56,410 - PHYSICS - INFO - Stage 1: Extraction Started
+2026-02-15 16:21:56,410 - PHYSICS - INFO - Starting Extraction Phase...
+2026-02-15 16:22:16,032 - PHYSICS - INFO - Classified 819 items from 35 pages.
+2026-02-15 16:22:48,482 - PHYSICS - INFO - Stage 1: Extraction Completed
