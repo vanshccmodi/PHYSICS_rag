@@ -1,0 +1,111 @@
+[
+    {
+        "query": "What is torque?",
+        "expected_ids": [
+            "6.7.1"
+        ],
+        "expected_keywords": [
+            "moment of force",
+            "torque",
+            "rotational analogue"
+        ]
+    },
+    {
+        "query": "Formula for rotational kinetic energy?",
+        "expected_ids": [
+            "6.9",
+            "6.11"
+        ],
+        "expected_keywords": [
+            "kinetic energy",
+            "1/2 I",
+            "moment of inertia"
+        ]
+    },
+    {
+        "query": "Why does the center of mass matter in collisions?",
+        "expected_ids": [
+            "6.3"
+        ],
+        "expected_keywords": [
+            "explosion",
+            "external force",
+            "momentum",
+            "collision"
+        ]
+    },
+    {
+        "query": "Value of gravitational constant G?",
+        "expected_ids": [],
+        "expected_keywords": [
+            "gravitational constant"
+        ]
+    },
+    {
+        "query": "Define the vector product of two vectors.",
+        "expected_ids": [
+            "6.5"
+        ],
+        "expected_keywords": [
+            "vector product",
+            "cross product",
+            "right hand rule"
+        ]
+    },
+    {
+        "query": "State the theorem of parallel axes.",
+        "expected_ids": [
+            "6.9"
+        ],
+        "expected_keywords": [
+            "parallel axes",
+            "theorem",
+            "moment of inertia"
+        ]
+    },
+    {
+        "query": "What is the condition for equilibrium of a rigid body?",
+        "expected_ids": [
+            "6.8"
+        ],
+        "expected_keywords": [
+            "equilibrium",
+            "total torque",
+            "zero"
+        ]
+    },
+    {
+        "query": "Derive the relation between torque and angular momentum.",
+        "expected_ids": [
+            "6.7.2",
+            "6.11"
+        ],
+        "expected_keywords": [
+            "angular momentum",
+            "torque",
+            "rate of change"
+        ]
+    },
+    {
+        "query": "What is the center of gravity?",
+        "expected_ids": [
+            "6.8.2"
+        ],
+        "expected_keywords": [
+            "center of gravity",
+            "gravitational torque",
+            "balance"
+        ]
+    },
+    {
+        "query": "Distinguish between center of mass and center of gravity.",
+        "expected_ids": [
+            "6.8.2"
+        ],
+        "expected_keywords": [
+            "depend on gravity",
+            "distribution of mass",
+            "coincide"
+        ]
+    }
+]

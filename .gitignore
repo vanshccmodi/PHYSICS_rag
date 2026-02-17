@@ -1,2 +1,21 @@
 .venv
 .env
+__pycache__/
+*.pyc
+
+# Qdrant Database directories
+qdrant_db/
+FINAL/qdrant_db/
+qdrant_data/
+qdrant_data_*/
+qdrant_benchmark_*/
+qdrant_final_*/
+
+# MLflow
+mlrun/
+mlruns/
+mlflow.db
+
+# Logs
+logs/
+*.log

@@ -1,0 +1,10 @@
+streamlit
+groq
+python-dotenv
+langchain-huggingface
+langchain-experimental
+qdrant-client
+sentence-transformers
+rank-bm25
+numpy
+torch

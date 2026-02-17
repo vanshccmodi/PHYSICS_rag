@@ -22,10 +22,24 @@ embedding:
   device: "cpu" # or cpu
 
 vector_store:
-  collection_name: "physics_textbook_gte_small"
-  path: "qdrant_data_gte_small"
+  collection_name: "physics_final_gte_small_fixed"
+  path: "qdrant_final_gte_small_fixed"
   distance_metric: "COSINE"
   vector_size: 384
+
+retrieval:
+  strategy: "hybrid"  # Options: dense, bm25, hybrid
+  initial_k: 10  # Fetch more candidates for better recall
+  top_k: 5  # Return top 5 results to user
+  rrf_k: 60  # RRF constant (default: 60)
+  use_reranker: false  # Set to true to enable reranking
+  reranker_model: null  # Options: "cross-encoder/ms-marco-MiniLM-L-6-v2", "BAAI/bge-reranker-base"
+
+llm:
+  backend: "mock"  # Options: mock, openai, ollama, groq
+  model: "gpt-4"  # For openai: gpt-4, gpt-3.5-turbo | For ollama: llama3.1, mistral | For groq: llama-3.1-70b-versatile
+  temperature: 0.7
+  max_tokens: 500
 
 evaluation:
   test_queries:
